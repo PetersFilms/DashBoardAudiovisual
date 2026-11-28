@@ -637,21 +637,24 @@
    "card": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-3-40f1e7f422b9816a8101d74183f12462",
    "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 3",
    "gravado": "2026-11-27",
-   "em": "2026-11-05 12:53"
+   "em": "2026-11-05 12:53",
+   "mantido": "evento sumiu da agenda, mas o card já está em 'None'"
   },
   {
    "chave": "2026-11-27|[glar] mini podcast corte 4",
    "card": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-4-40f1e7f422b98112b33feaed0cc043e5",
    "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 4",
    "gravado": "2026-11-27",
-   "em": "2026-11-05 12:53"
+   "em": "2026-11-05 12:53",
+   "mantido": "evento sumiu da agenda, mas o card já está em 'None'"
   },
   {
    "chave": "2026-11-27|[glar] mini podcast corte 5",
    "card": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-5-40f1e7f422b98112b642d0b85489c1b7",
    "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 5",
    "gravado": "2026-11-27",
-   "em": "2026-11-05 12:53"
+   "em": "2026-11-05 12:53",
+   "mantido": "evento sumiu da agenda, mas o card já está em 'None'"
   },
   {
    "chave": "2026-11-09|captacao - pikolin",
@@ -748,7 +751,37 @@
    "card": "https://app.notion.com/p/JARDIM-CAPTA-O-4251e7f422b981999d4bdafaa9eb4a5b",
    "titulo": "[JARDIM] CAPTAÇÃO",
    "gravado": "2026-12-03",
-   "em": "2026-11-27 06:13"
+   "em": "2026-11-27 06:13",
+   "arquivado": "2026-11-28 16:15",
+   "motivo_arquivo": "evento cancelado/apagado na agenda"
+  },
+  {
+   "chave": "2026-12-01|[glar] mini podcast corte 3",
+   "card": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-3-4261e7f422b98136b885d8541cf91b1f",
+   "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 3",
+   "gravado": "2026-12-01",
+   "em": "2026-11-28 16:14"
+  },
+  {
+   "chave": "2026-12-01|[glar] mini podcast corte 4",
+   "card": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-4-4261e7f422b9811da440f9e12921e1de",
+   "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 4",
+   "gravado": "2026-12-01",
+   "em": "2026-11-28 16:15"
+  },
+  {
+   "chave": "2026-12-01|[glar] mini podcast corte 5",
+   "card": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-5-4261e7f422b981a8aec9c6e687da1a61",
+   "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 5",
+   "gravado": "2026-12-01",
+   "em": "2026-11-28 16:15"
+  },
+  {
+   "chave": "2026-12-07|captacao jardim",
+   "card": "https://app.notion.com/p/JARDIM-CAPTA-O-4261e7f422b981bc82d6d787032273b2",
+   "titulo": "[JARDIM] CAPTAÇÃO",
+   "gravado": "2026-12-07",
+   "em": "2026-11-28 16:15"
   }
  ]
 }
