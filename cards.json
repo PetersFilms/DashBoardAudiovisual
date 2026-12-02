@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T04:24:16-03:00",
+ "gerado_em": "2026-12-02T02:09:22-03:00",
  "mes_ref": "2026-12",
  "meta_mes": 50,
  "meta_dist": {
@@ -9740,15 +9740,15 @@
   {
    "titulo": "[HAGUE IZAKAYA] VÍDEO 03",
    "cliente": "HAGUE IZAKAYA",
-   "status": "Editar",
+   "status": "Editado",
    "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": null,
    "categorias": [],
    "complexidade": null,
    "prazo": "2026-11-30",
-   "ed_ini": null,
-   "ed_fim": null,
+   "ed_ini": "2026-12-01T22:01:00.000-03:00",
+   "ed_fim": "2026-12-01T22:58:00.000-03:00",
    "alt_ini": null,
    "alt_fim": null,
    "gravado": "2026-11-19",
@@ -9794,7 +9794,7 @@
   {
    "titulo": "[BABY DOLLY] INAUGURAÇÃO ESPAÇO PET",
    "cliente": "BABY DOLLY",
-   "status": "Alteração",
+   "status": "Editado",
    "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": "Highlight",
@@ -9804,7 +9804,7 @@
    "complexidade": "Intermediário",
    "prazo": "2026-11-30",
    "ed_ini": "2026-11-23T10:13:00.000-03:00",
-   "ed_fim": "2026-11-24T11:40:00.000-03:00",
+   "ed_fim": "2026-12-01T18:55:00.000-03:00",
    "alt_ini": "2026-11-30T22:29:00.000-03:00",
    "alt_fim": null,
    "gravado": "2026-11-14",
