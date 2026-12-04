@@ -760,21 +760,24 @@
    "card": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-3-4261e7f422b98136b885d8541cf91b1f",
    "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 3",
    "gravado": "2026-12-01",
-   "em": "2026-11-28 16:14"
+   "em": "2026-11-28 16:14",
+   "mantido": "evento sumiu da agenda, mas o card já está em 'None'"
   },
   {
    "chave": "2026-12-01|[glar] mini podcast corte 4",
    "card": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-4-4261e7f422b9811da440f9e12921e1de",
    "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 4",
    "gravado": "2026-12-01",
-   "em": "2026-11-28 16:15"
+   "em": "2026-11-28 16:15",
+   "mantido": "evento sumiu da agenda, mas o card já está em 'None'"
   },
   {
    "chave": "2026-12-01|[glar] mini podcast corte 5",
    "card": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-5-4261e7f422b981a8aec9c6e687da1a61",
    "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 5",
    "gravado": "2026-12-01",
-   "em": "2026-11-28 16:15"
+   "em": "2026-11-28 16:15",
+   "mantido": "evento sumiu da agenda, mas o card já está em 'None'"
   },
   {
    "chave": "2026-12-07|captacao jardim",
@@ -795,14 +798,31 @@
    "card": "https://app.notion.com/p/CHOKOLATEN-CAPTA-O-42b1e7f422b981d49482d4ef3ed44d7e",
    "titulo": "[CHOKOLATEN] CAPTAÇÃO",
    "gravado": "2026-12-04",
-   "em": "2026-12-03 02:49"
+   "em": "2026-12-03 02:49",
+   "arquivado": "2026-12-04 12:29",
+   "motivo_arquivo": "evento cancelado/apagado na agenda"
   },
   {
    "chave": "2026-12-08|captacao - andressa corretora",
    "card": "https://app.notion.com/p/CAPTA-O-Capta-o-Andressa-Corretora-42b1e7f422b981bc8e1dd178b2c9d0b2",
    "titulo": "CAPTAÇÃO — Captação - Andressa Corretora",
    "gravado": "2026-12-08",
-   "em": "2026-12-03 02:49"
+   "em": "2026-12-03 02:49",
+   "mantido": "evento sumiu da agenda, mas o card já está em 'None'"
+  },
+  {
+   "chave": "2026-12-07|captacao - proma",
+   "card": "https://app.notion.com/p/PROMA-CAPTA-O-42c1e7f422b981c99a64c2d4bc3e5b12",
+   "titulo": "[PROMA] CAPTAÇÃO",
+   "gravado": "2026-12-07",
+   "em": "2026-12-04 12:29"
+  },
+  {
+   "chave": "2026-12-08|captacao - alessandra corretora",
+   "card": "https://app.notion.com/p/ALESSANDRA-CAPTA-O-CORRETORA-42c1e7f422b98172aed3e98ae59c0138",
+   "titulo": "[ALESSANDRA] CAPTAÇÃO CORRETORA",
+   "gravado": "2026-12-08",
+   "em": "2026-12-04 12:29"
   }
  ]
 }
