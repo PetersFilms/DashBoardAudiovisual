@@ -1,12 +1,6 @@
 {
- "gerado_em": "2026-12-03T02:49:30-03:00",
+ "gerado_em": "2026-12-04T03:31:00-03:00",
  "captacoes": [
-  {
-   "data": "2026-10-19",
-   "hora": "09:30",
-   "titulo": "Captação - Proma + Real Vidros",
-   "cliente": "PROMA + REAL VIDROS"
-  },
   {
    "data": "2026-10-20",
    "hora": "14:00",
@@ -128,28 +122,10 @@
    "cliente": "✓ CAPTAÇÃO"
   },
   {
-   "data": "2026-12-01",
-   "hora": "14:30",
-   "titulo": "[GLAR] Mini Podcast Corte 3",
-   "cliente": "[GLAR] MINI PODCAST CORTE 3"
-  },
-  {
-   "data": "2026-12-01",
-   "hora": "15:30",
-   "titulo": "[GLAR] Mini Podcast Corte 4",
-   "cliente": "[GLAR] MINI PODCAST CORTE 4"
-  },
-  {
-   "data": "2026-12-01",
-   "hora": "16:30",
-   "titulo": "[GLAR] Mini Podcast Corte 5",
-   "cliente": "[GLAR] MINI PODCAST CORTE 5"
-  },
-  {
-   "data": "2026-12-04",
-   "hora": "09:00",
-   "titulo": "Captação Chokolaten",
-   "cliente": "CHOKOLATEN"
+   "data": "2026-12-07",
+   "hora": "08:00",
+   "titulo": "Captação - Proma",
+   "cliente": "PROMA"
   },
   {
    "data": "2026-12-07",
@@ -160,8 +136,8 @@
   {
    "data": "2026-12-08",
    "hora": "10:00",
-   "titulo": "Captação - Andressa Corretora",
-   "cliente": "ANDRESSA CORRETORA"
+   "titulo": "Captação - Alessandra Corretora",
+   "cliente": "ALESSANDRA CORRETORA"
   }
  ]
 }
