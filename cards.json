@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T21:08:16-03:00",
+ "gerado_em": "2026-12-08T08:26:58-03:00",
  "mes_ref": "2026-12",
  "meta_mes": 50,
  "meta_dist": {
@@ -10021,14 +10021,14 @@
   {
    "titulo": "[ALESSANDRA] IMÓVEL IA",
    "cliente": "ALESSANDRA",
-   "status": "Editar",
+   "status": "Executando",
    "fase": null,
    "responsavel": "Petterson",
    "categoria": null,
    "categorias": [],
    "complexidade": null,
    "prazo": "2026-12-11",
-   "ed_ini": null,
+   "ed_ini": "2026-12-07T21:30:00.000-03:00",
    "ed_fim": null,
    "alt_ini": null,
    "alt_fim": null,
@@ -10037,8 +10037,8 @@
    "url": "https://app.notion.com/p/ALESSANDRA-IM-VEL-IA-42b1e7f422b98057995ffb525e7239cb"
   },
   {
-   "titulo": "[ALESSANDRA] CAPTAÇÃO CORRETORA",
-   "cliente": "ALESSANDRA",
+   "titulo": "[EVOLVE] CAPTAÇÃO",
+   "cliente": "EVOLVE",
    "status": null,
    "fase": "Captação",
    "responsavel": null,
@@ -10050,9 +10050,9 @@
    "ed_fim": null,
    "alt_ini": null,
    "alt_fim": null,
-   "gravado": "2026-12-08",
+   "gravado": "2026-12-15",
    "publicacao": null,
-   "url": "https://app.notion.com/p/ALESSANDRA-CAPTA-O-CORRETORA-42c1e7f422b98172aed3e98ae59c0138"
+   "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-4301e7f422b9818b9152e18868602e96"
   },
   {
    "titulo": "[PROMA] CAPTAÇÃO",
