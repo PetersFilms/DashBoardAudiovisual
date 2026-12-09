@@ -1,16 +1,16 @@
 {
- "gerado_em": "2026-12-09T04:17:03-03:00",
+ "gerado_em": "2026-12-09T19:53:05-03:00",
  "captacoes": [
   {
    "data": "2026-10-27",
-   "hora": "11:00",
-   "titulo": "✓ Captação - Evolve (depoimento)",
+   "hora": "09:30",
+   "titulo": "✓ Captação - Lapidato",
    "cliente": "✓ CAPTAÇÃO"
   },
   {
    "data": "2026-10-27",
-   "hora": "16:30",
-   "titulo": "✓ Captação - Lapidato",
+   "hora": "11:00",
+   "titulo": "✓ Captação - Evolve (depoimento)",
    "cliente": "✓ CAPTAÇÃO"
   },
   {
@@ -126,6 +126,12 @@
    "hora": "16:00",
    "titulo": "Captação - Evolve",
    "cliente": "EVOLVE"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "15:00",
+   "titulo": "Captação - Hague",
+   "cliente": "HAGUE"
   }
  ]
 }
