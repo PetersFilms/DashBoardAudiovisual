@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T13:48:38-03:00",
+ "gerado_em": "2026-12-14T03:51:16-03:00",
  "mes_ref": "2026-12",
  "meta_mes": 50,
  "meta_dist": {
@@ -10021,7 +10021,7 @@
   {
    "titulo": "[ALESSANDRA] IMÓVEL IA",
    "cliente": "ALESSANDRA",
-   "status": "Executando",
+   "status": "Editado",
    "fase": null,
    "responsavel": "Petterson",
    "categoria": null,
@@ -10029,7 +10029,7 @@
    "complexidade": null,
    "prazo": "2026-12-11",
    "ed_ini": "2026-12-07T21:30:00.000-03:00",
-   "ed_fim": null,
+   "ed_fim": "2026-12-14T02:19:00.000-03:00",
    "alt_ini": null,
    "alt_fim": null,
    "gravado": "2026-12-01",
