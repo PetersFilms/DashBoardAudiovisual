@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T16:27:15-03:00",
+ "gerado_em": "2026-12-17T20:14:25-03:00",
  "captacoes": [
   {
    "data": "2026-11-04",
@@ -100,14 +100,14 @@
   {
    "data": "2026-12-15",
    "hora": "15:30",
-   "titulo": "Captação - Evolve",
-   "cliente": "EVOLVE"
+   "titulo": "✓ Captação - Evolve",
+   "cliente": "✓ CAPTAÇÃO"
   },
   {
    "data": "2026-12-16",
    "hora": "15:00",
-   "titulo": "Captação - Hague",
-   "cliente": "HAGUE"
+   "titulo": "✓ Captação - Hague",
+   "cliente": "✓ CAPTAÇÃO"
   }
  ]
 }
