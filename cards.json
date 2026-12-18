@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T07:09:30-03:00",
+ "gerado_em": "2026-12-18T13:31:55-03:00",
  "mes_ref": "2026-12",
  "meta_mes": 50,
  "meta_dist": {
@@ -9949,7 +9949,7 @@
   {
    "titulo": "[CUNHA] VÍDEO 02",
    "cliente": "CUNHA",
-   "status": "Editado",
+   "status": "Aprovado/Finalizado",
    "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": null,
@@ -9985,7 +9985,7 @@
   {
    "titulo": "[EMPÓRIO DAS PEDRAS] VISITA NAVEGANTES",
    "cliente": "EMPÓRIO DAS PEDRAS",
-   "status": "Editado",
+   "status": "Aprovado/Finalizado",
    "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": null,
@@ -10003,7 +10003,7 @@
   {
    "titulo": "[EVOLVE] TRAMONTINA",
    "cliente": "EVOLVE",
-   "status": "Editado",
+   "status": "Aprovado/Finalizado",
    "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": null,
@@ -10039,14 +10039,14 @@
   {
    "titulo": "[PROMA] HYPERION",
    "cliente": "PROMA",
-   "status": "Editar",
+   "status": "Executando",
    "fase": null,
    "responsavel": "Petterson",
    "categoria": null,
    "categorias": [],
    "complexidade": null,
    "prazo": "2026-12-17",
-   "ed_ini": null,
+   "ed_ini": "2026-12-18T10:40:00.000-03:00",
    "ed_fim": null,
    "alt_ini": null,
    "alt_fim": null,
@@ -10057,20 +10057,38 @@
   {
    "titulo": "[PROMA] HELIANTHUS",
    "cliente": "PROMA",
-   "status": "Editar",
+   "status": "Editado",
    "fase": null,
    "responsavel": "Petterson",
    "categoria": null,
    "categorias": [],
    "complexidade": null,
    "prazo": "2026-12-17",
+   "ed_ini": "2026-12-18T10:40:00.000-03:00",
+   "ed_fim": "2026-12-18T12:18:00.000-03:00",
+   "alt_ini": null,
+   "alt_fim": null,
+   "gravado": "2026-12-07",
+   "publicacao": null,
+   "url": "https://app.notion.com/p/PROMA-HELIANTHUS-4301e7f422b980e98a95c9ad9217a520"
+  },
+  {
+   "titulo": "[JARDIM] NATAL",
+   "cliente": "JARDIM",
+   "status": "Editar",
+   "fase": "Edição",
+   "responsavel": "Petterson",
+   "categoria": null,
+   "categorias": [],
+   "complexidade": null,
+   "prazo": "2026-12-18",
    "ed_ini": null,
    "ed_fim": null,
    "alt_ini": null,
    "alt_fim": null,
    "gravado": "2026-12-07",
    "publicacao": null,
-   "url": "https://app.notion.com/p/PROMA-HELIANTHUS-4301e7f422b980e98a95c9ad9217a520"
+   "url": "https://app.notion.com/p/JARDIM-NATAL-4381e7f422b9814a8bebf1ce398573a7"
   },
   {
    "titulo": "[JARDIM] AGRADECIMENTO",
@@ -10199,24 +10217,6 @@
    "gravado": "2026-12-10",
    "publicacao": null,
    "url": "https://app.notion.com/p/CHOKOLATEN-V-DEO-05-4361e7f422b981caa482c57a7f039f25"
-  },
-  {
-   "titulo": "[JARDIM] NATAL",
-   "cliente": "JARDIM",
-   "status": "Editar",
-   "fase": "Edição",
-   "responsavel": "Petterson",
-   "categoria": null,
-   "categorias": [],
-   "complexidade": null,
-   "prazo": "2026-12-19",
-   "ed_ini": null,
-   "ed_fim": null,
-   "alt_ini": null,
-   "alt_fim": null,
-   "gravado": "2026-12-07",
-   "publicacao": null,
-   "url": "https://app.notion.com/p/JARDIM-NATAL-4381e7f422b9814a8bebf1ce398573a7"
   },
   {
    "titulo": "[EVOLVE] AGRADECIMENTO FIM DE ANO",
