@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T19:38:16-03:00",
+ "gerado_em": "2026-12-19T22:31:29-03:00",
  "mes_ref": "2026-12",
  "meta_mes": 50,
  "meta_dist": {
@@ -10093,7 +10093,7 @@
   {
    "titulo": "[JARDIM] AGRADECIMENTO",
    "cliente": "JARDIM",
-   "status": "Executando",
+   "status": "Editado",
    "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": "Institucional",
@@ -10103,7 +10103,7 @@
    "complexidade": "Intermediário",
    "prazo": "2026-12-18",
    "ed_ini": "2026-12-18T16:29:00.000-03:00",
-   "ed_fim": null,
+   "ed_fim": "2026-12-19T21:26:00.000-03:00",
    "alt_ini": null,
    "alt_fim": null,
    "gravado": "2026-12-07",
