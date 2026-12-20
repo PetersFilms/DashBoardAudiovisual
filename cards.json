@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T15:01:57-03:00",
+ "gerado_em": "2026-12-20T18:59:47-03:00",
  "mes_ref": "2026-12",
  "meta_mes": 50,
  "meta_dist": {
@@ -9893,22 +9893,40 @@
    "url": "https://app.notion.com/p/EVOLVE-APARTAMENTO-PI-ARRAS-4261e7f422b9817fb195f2eb89a7c10c"
   },
   {
-   "titulo": "[HAGUE IZAKAYA] VÍDEO 04",
+   "titulo": "[HAGUE IZAKAYA] PASSADO PRESENTE FUTURO",
    "cliente": "HAGUE IZAKAYA",
-   "status": "Editar",
+   "status": "Executando",
    "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": null,
    "categorias": [],
    "complexidade": "Intermediário",
    "prazo": "2026-12-04",
-   "ed_ini": null,
+   "ed_ini": "2026-12-20T18:37:00.000-03:00",
    "ed_fim": null,
    "alt_ini": null,
    "alt_fim": null,
    "gravado": "2026-11-19",
    "publicacao": null,
-   "url": "https://app.notion.com/p/HAGUE-IZAKAYA-V-DEO-04-4261e7f422b981dba4d0e164b413e3ff"
+   "url": "https://app.notion.com/p/HAGUE-IZAKAYA-PASSADO-PRESENTE-FUTURO-43c1e7f422b980fd81e3cfcc9386269d"
+  },
+  {
+   "titulo": "[HAGUE IZAKAYA] CARDÁPIO",
+   "cliente": "HAGUE IZAKAYA",
+   "status": "Executando",
+   "fase": "Edição",
+   "responsavel": "Petterson",
+   "categoria": null,
+   "categorias": [],
+   "complexidade": "Intermediário",
+   "prazo": "2026-12-04",
+   "ed_ini": "2026-12-20T18:32:00.000-03:00",
+   "ed_fim": null,
+   "alt_ini": null,
+   "alt_fim": null,
+   "gravado": "2026-11-19",
+   "publicacao": null,
+   "url": "https://app.notion.com/p/HAGUE-IZAKAYA-CARD-PIO-4261e7f422b981dba4d0e164b413e3ff"
   },
   {
    "titulo": "[EMPÓRIO DAS PEDRAS] CASA MORRO",
@@ -9929,22 +9947,22 @@
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-CASA-MORRO-4221e7f422b98051b1d6d8dcb2a0b306"
   },
   {
-   "titulo": "[HAGUE IZAKAYA] VÍDEO 05",
+   "titulo": "[HAGUE IZAKAYA] BANDEJA CAINDO",
    "cliente": "HAGUE IZAKAYA",
-   "status": "Editar",
+   "status": "Executando",
    "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": null,
    "categorias": [],
    "complexidade": "Intermediário",
    "prazo": "2026-12-07",
-   "ed_ini": null,
+   "ed_ini": "2026-12-20T18:32:00.000-03:00",
    "ed_fim": null,
    "alt_ini": null,
    "alt_fim": null,
    "gravado": "2026-11-19",
    "publicacao": null,
-   "url": "https://app.notion.com/p/HAGUE-IZAKAYA-V-DEO-05-4261e7f422b9814f88a4f42c54d5c210"
+   "url": "https://app.notion.com/p/HAGUE-IZAKAYA-BANDEJA-CAINDO-4261e7f422b9814f88a4f42c54d5c210"
   },
   {
    "titulo": "[CUNHA] VÍDEO 02",
@@ -10224,9 +10242,9 @@
    "status": "Editar",
    "fase": "Edição",
    "responsavel": "Petterson",
-   "categoria": "Institucional",
+   "categoria": "PodCast",
    "categorias": [
-    "Institucional"
+    "PodCast"
    ],
    "complexidade": "Intermediário",
    "prazo": "2026-12-19",
@@ -10239,42 +10257,24 @@
    "url": "https://app.notion.com/p/EVOLVE-AGRADECIMENTO-FIM-DE-ANO-4381e7f422b9815fbc55dd66a1d43216"
   },
   {
-   "titulo": "[HAGUE IZAKAYA] AGRADECIMENTO FIM DE ANO",
+   "titulo": "[HAGUE IZAKAYA] KANPAI",
    "cliente": "HAGUE IZAKAYA",
-   "status": "Editar",
+   "status": "Executando",
    "fase": "Edição",
    "responsavel": "Petterson",
-   "categoria": "Institucional",
+   "categoria": "Reels",
    "categorias": [
-    "Institucional"
+    "Reels"
    ],
    "complexidade": "Intermediário",
    "prazo": "2026-12-19",
-   "ed_ini": null,
+   "ed_ini": "2026-12-20T18:33:00.000-03:00",
    "ed_fim": null,
    "alt_ini": null,
    "alt_fim": null,
    "gravado": "2026-12-16",
    "publicacao": null,
-   "url": "https://app.notion.com/p/HAGUE-IZAKAYA-AGRADECIMENTO-FIM-DE-ANO-4381e7f422b981658f7cc9170d4d045c"
-  },
-  {
-   "titulo": "[EVOLVE] HOME TREE — AUTOMAÇÃO DO SHOWROOM",
-   "cliente": "EVOLVE",
-   "status": "Editar",
-   "fase": "Edição",
-   "responsavel": "Petterson",
-   "categoria": null,
-   "categorias": [],
-   "complexidade": "Intermediário",
-   "prazo": "2026-12-20",
-   "ed_ini": null,
-   "ed_fim": null,
-   "alt_ini": null,
-   "alt_fim": null,
-   "gravado": "2026-12-16",
-   "publicacao": null,
-   "url": "https://app.notion.com/p/EVOLVE-HOME-TREE-AUTOMA-O-DO-SHOWROOM-4381e7f422b981bebbfffdc8438eedb0"
+   "url": "https://app.notion.com/p/HAGUE-IZAKAYA-KANPAI-4381e7f422b981658f7cc9170d4d045c"
   },
   {
    "titulo": "[HAGUE] CAPTAÇÃO",
