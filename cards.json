@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T03:40:54-03:00",
+ "gerado_em": "2026-12-21T13:25:26-03:00",
  "mes_ref": "2026-12",
  "meta_mes": 50,
  "meta_dist": {
@@ -10167,7 +10167,7 @@
   {
    "titulo": "[CHOKOLATEN] DEGUSTAÇÃO",
    "cliente": "CHOKOLATEN",
-   "status": "Executando",
+   "status": "Editado",
    "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": null,
@@ -10175,7 +10175,7 @@
    "complexidade": "Intermediário",
    "prazo": "2026-12-18",
    "ed_ini": "2026-12-21T00:23:00.000-03:00",
-   "ed_fim": null,
+   "ed_fim": "2026-12-21T03:46:00.000-03:00",
    "alt_ini": null,
    "alt_fim": null,
    "gravado": "2026-12-10",
@@ -10201,9 +10201,9 @@
    "url": "https://app.notion.com/p/CHOKOLATEN-V-DEO-03-4361e7f422b9815da65ccd4a53234b6f"
   },
   {
-   "titulo": "[CHOKOLATEN] VÍDEO 01",
+   "titulo": "[CHOKOLATEN] CHOKOQUEBRA DERRETIDO",
    "cliente": "CHOKOLATEN",
-   "status": "Executando",
+   "status": "Editado",
    "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": null,
@@ -10211,12 +10211,12 @@
    "complexidade": "Intermediário",
    "prazo": "2026-12-18",
    "ed_ini": "2026-12-21T00:23:00.000-03:00",
-   "ed_fim": null,
+   "ed_fim": "2026-12-21T03:47:00.000-03:00",
    "alt_ini": null,
    "alt_fim": null,
    "gravado": "2026-12-10",
    "publicacao": null,
-   "url": "https://app.notion.com/p/CHOKOLATEN-V-DEO-01-4361e7f422b9819db92df3be71d94344"
+   "url": "https://app.notion.com/p/CHOKOLATEN-CHOKOQUEBRA-DERRETIDO-4361e7f422b9819db92df3be71d94344"
   },
   {
    "titulo": "[EVOLVE] AGRADECIMENTO FIM DE ANO",
