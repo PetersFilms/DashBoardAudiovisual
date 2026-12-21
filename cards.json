@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T13:25:26-03:00",
+ "gerado_em": "2026-12-21T20:20:46-03:00",
  "mes_ref": "2026-12",
  "meta_mes": 50,
  "meta_dist": {
@@ -10039,7 +10039,7 @@
   {
    "titulo": "[ALESSANDRA] IMÓVEL IA",
    "cliente": "ALESSANDRA",
-   "status": "Alterado",
+   "status": "Editado",
    "fase": null,
    "responsavel": "Petterson",
    "categoria": null,
@@ -10047,9 +10047,9 @@
    "complexidade": "Avançado",
    "prazo": "2026-12-11",
    "ed_ini": "2026-12-07T21:30:00.000-03:00",
-   "ed_fim": "2026-12-14T02:19:00.000-03:00",
+   "ed_fim": "2026-12-21T17:40:00.000-03:00",
    "alt_ini": "2026-12-14T09:20:00.000-03:00",
-   "alt_fim": "2026-12-17T16:35:00.000-03:00",
+   "alt_fim": "2026-12-17",
    "gravado": "2026-12-01",
    "publicacao": null,
    "url": "https://app.notion.com/p/ALESSANDRA-IM-VEL-IA-42b1e7f422b98057995ffb525e7239cb"
@@ -10131,7 +10131,7 @@
   {
    "titulo": "[CHOKOLATEN] VÍDEO 02",
    "cliente": "CHOKOLATEN",
-   "status": "Executando",
+   "status": "Editado",
    "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": null,
@@ -10139,30 +10139,12 @@
    "complexidade": "Intermediário",
    "prazo": "2026-12-18",
    "ed_ini": "2026-12-21T00:23:00.000-03:00",
-   "ed_fim": null,
+   "ed_fim": "2026-12-21T17:24:00.000-03:00",
    "alt_ini": null,
    "alt_fim": null,
    "gravado": "2026-12-10",
    "publicacao": null,
    "url": "https://app.notion.com/p/CHOKOLATEN-V-DEO-02-4361e7f422b9812ea3b1c084c4ce7a4c"
-  },
-  {
-   "titulo": "[CHOKOLATEN] VÍDEO 04",
-   "cliente": "CHOKOLATEN",
-   "status": "Executando",
-   "fase": "Edição",
-   "responsavel": "Petterson",
-   "categoria": null,
-   "categorias": [],
-   "complexidade": "Intermediário",
-   "prazo": "2026-12-18",
-   "ed_ini": "2026-12-21T00:23:00.000-03:00",
-   "ed_fim": null,
-   "alt_ini": null,
-   "alt_fim": null,
-   "gravado": "2026-12-10",
-   "publicacao": null,
-   "url": "https://app.notion.com/p/CHOKOLATEN-V-DEO-04-4361e7f422b9814ab0ccc0a793c26b5c"
   },
   {
    "titulo": "[CHOKOLATEN] DEGUSTAÇÃO",
@@ -10185,7 +10167,7 @@
   {
    "titulo": "[CHOKOLATEN] VÍDEO 03",
    "cliente": "CHOKOLATEN",
-   "status": "Executando",
+   "status": "Editado",
    "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": null,
@@ -10193,7 +10175,7 @@
    "complexidade": "Intermediário",
    "prazo": "2026-12-18",
    "ed_ini": "2026-12-21T00:23:00.000-03:00",
-   "ed_fim": null,
+   "ed_fim": "2026-12-21T17:24:00.000-03:00",
    "alt_ini": null,
    "alt_fim": null,
    "gravado": "2026-12-10",
@@ -10219,26 +10201,6 @@
    "url": "https://app.notion.com/p/CHOKOLATEN-CHOKOQUEBRA-DERRETIDO-4361e7f422b9819db92df3be71d94344"
   },
   {
-   "titulo": "[EVOLVE] AGRADECIMENTO FIM DE ANO",
-   "cliente": "EVOLVE",
-   "status": "Editar",
-   "fase": "Edição",
-   "responsavel": "Petterson",
-   "categoria": "PodCast",
-   "categorias": [
-    "PodCast"
-   ],
-   "complexidade": "Intermediário",
-   "prazo": "2026-12-19",
-   "ed_ini": null,
-   "ed_fim": null,
-   "alt_ini": null,
-   "alt_fim": null,
-   "gravado": "2026-12-15",
-   "publicacao": null,
-   "url": "https://app.notion.com/p/EVOLVE-AGRADECIMENTO-FIM-DE-ANO-4381e7f422b9815fbc55dd66a1d43216"
-  },
-  {
    "titulo": "[HAGUE IZAKAYA] KANPAI",
    "cliente": "HAGUE IZAKAYA",
    "status": "Editado",
@@ -10259,15 +10221,36 @@
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-KANPAI-4381e7f422b981658f7cc9170d4d045c"
   },
   {
+   "titulo": "[EVOLVE] AGRADECIMENTO FIM DE ANO",
+   "cliente": "EVOLVE",
+   "status": "Editar",
+   "fase": "Edição",
+   "responsavel": "Petterson",
+   "categoria": "PodCast",
+   "categorias": [
+    "PodCast",
+    "Reels"
+   ],
+   "complexidade": "Intermediário",
+   "prazo": "2026-12-22",
+   "ed_ini": null,
+   "ed_fim": null,
+   "alt_ini": null,
+   "alt_fim": null,
+   "gravado": "2026-12-15",
+   "publicacao": null,
+   "url": "https://app.notion.com/p/EVOLVE-AGRADECIMENTO-FIM-DE-ANO-4381e7f422b9815fbc55dd66a1d43216"
+  },
+  {
    "titulo": "[GRANADA] MURPHY",
    "cliente": "GRANADA",
    "status": "Editar",
-   "fase": null,
+   "fase": "Edição",
    "responsavel": "Petterson",
    "categoria": null,
    "categorias": [],
-   "complexidade": null,
-   "prazo": null,
+   "complexidade": "Intermediário",
+   "prazo": "2026-12-23",
    "ed_ini": null,
    "ed_fim": null,
    "alt_ini": null,
@@ -10280,8 +10263,26 @@
    "titulo": "[GRANADA] HALF HYROX",
    "cliente": "GRANADA",
    "status": "Editar",
-   "fase": null,
+   "fase": "Edição",
    "responsavel": "Petterson",
+   "categoria": null,
+   "categorias": [],
+   "complexidade": "Intermediário",
+   "prazo": "2026-12-23",
+   "ed_ini": null,
+   "ed_fim": null,
+   "alt_ini": null,
+   "alt_fim": null,
+   "gravado": null,
+   "publicacao": null,
+   "url": "https://app.notion.com/p/GRANADA-HALF-HYROX-43d1e7f422b980efa782c5f3fbe0a48c"
+  },
+  {
+   "titulo": "[EVOLVE] CAPTAÇÃO [] DESCARREGAR CARTÃO (CAPTAÇÃO 15/12)",
+   "cliente": "EVOLVE",
+   "status": null,
+   "fase": "Captação",
+   "responsavel": null,
    "categoria": null,
    "categorias": [],
    "complexidade": null,
@@ -10290,9 +10291,9 @@
    "ed_fim": null,
    "alt_ini": null,
    "alt_fim": null,
-   "gravado": null,
+   "gravado": "2026-12-21",
    "publicacao": null,
-   "url": "https://app.notion.com/p/GRANADA-HALF-HYROX-43d1e7f422b980efa782c5f3fbe0a48c"
+   "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-DESCARREGAR-CART-O-CAPTA-O-15-12-43d1e7f422b981898a34e58e3e318b84"
   },
   {
    "titulo": "[HAGUE] CAPTAÇÃO",
