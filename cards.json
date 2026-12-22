@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T20:20:46-03:00",
+ "gerado_em": "2026-12-22T01:43:27-03:00",
  "mes_ref": "2026-12",
  "meta_mes": 50,
  "meta_dist": {
@@ -10226,9 +10226,8 @@
    "status": "Editar",
    "fase": "Edição",
    "responsavel": "Petterson",
-   "categoria": "PodCast",
+   "categoria": "Reels",
    "categorias": [
-    "PodCast",
     "Reels"
    ],
    "complexidade": "Intermediário",
