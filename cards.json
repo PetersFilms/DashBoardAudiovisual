@@ -1,11 +1,7 @@
 {
- "gerado_em": "2026-12-23T11:29:17-03:00",
+ "gerado_em": "2026-12-23T11:33:48-03:00",
  "mes_ref": "2026-12",
- "meta_mes": 50,
- "meta_dist": {
-  "Maila": 70,
-  "Petterson": 30
- },
+ "meta_mes": 25,
  "meta_antecedencia_dias": 30,
  "cards": [
   {
@@ -24,6 +20,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-PRATOS-E-MEMES-30d1e7f422b98112aa7df9e4d724ce33"
   },
   {
@@ -42,6 +40,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/VIBAR-VIDEO-TV-RED-BULL-30d1e7f422b98196b078f265f0679e62"
   },
   {
@@ -60,6 +60,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/VIBAR-DJ-NIGHT-30d1e7f422b981f59481e5e9cc7fa603"
   },
   {
@@ -78,6 +80,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-HOME-VIDEO-01-30d1e7f422b981fc9689e895e1f9f576"
   },
   {
@@ -96,6 +100,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-CRIATIVO-VIN-LICO-30d1e7f422b9818ab6c3d3079688e1b8"
   },
   {
@@ -114,6 +120,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-NATAL-FINAL-DE-ANO-30d1e7f422b9814a8bb9e722dc4ed9ae"
   },
   {
@@ -132,6 +140,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-SOF-30d1e7f422b98109ac54c304500e68ac"
   },
   {
@@ -150,6 +160,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-CRIATIVOS-30d1e7f422b9813b8743f688987aa089"
   },
   {
@@ -168,6 +180,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-NATAL-delinear-30d1e7f422b981d9a338cf6a328d0f0f"
   },
   {
@@ -186,6 +200,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-PRESENTE-30d1e7f422b981b3bfcdc0a1784e7e8b"
   },
   {
@@ -204,6 +220,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-UNBOXING-30d1e7f422b981b59bb1d74e2b5f5e67"
   },
   {
@@ -224,6 +242,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-TALKING-HEAD-PROMO-CTA-30d1e7f422b9819f93b0e4277f2c955c"
   },
   {
@@ -244,6 +264,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-M-VEIS-NOVOS-30d1e7f422b981f79c07d3eab4869c22"
   },
   {
@@ -264,6 +286,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-COMPRAR-M-VEIS-30d1e7f422b981e98d84d09edcfbe737"
   },
   {
@@ -284,6 +308,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-PE-AS-MARIA-DOLORES-30d1e7f422b981799a0ff7c85b709a05"
   },
   {
@@ -304,6 +330,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-PE-AS-PROMO-ACESS-RIOS-30d1e7f422b981de9813df7e28972e94"
   },
   {
@@ -324,6 +352,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-PE-AS-PROMO-ROUPAS-30d1e7f422b98191b22ecf1f404f538b"
   },
   {
@@ -344,6 +374,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-PE-AS-PROMO-BOLSAS-01-30d1e7f422b981b8a814ea99e7e067e3"
   },
   {
@@ -364,6 +396,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-PE-AS-PROMO-BOLSAS-02-30d1e7f422b981dfb9e7edd39b7996b2"
   },
   {
@@ -384,6 +418,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-SUNSET-30d1e7f422b981769850efcfe0a657b4"
   },
   {
@@ -404,6 +440,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/FDM-IMERS-O-TEASER-30d1e7f422b981acb6c8c3eaa28e54b5"
   },
   {
@@ -424,6 +462,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HWOLF-PI-ARRAS-AP-30d1e7f422b981348cbffded12cf7c52"
   },
   {
@@ -444,6 +484,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-PRATOS-05-30d1e7f422b981e09cfce612d3ba71f1"
   },
   {
@@ -464,6 +506,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-PRATOS-02-30d1e7f422b9819c89f7ee28aa886d08"
   },
   {
@@ -484,6 +528,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-02-30d1e7f422b981139982f38737fdba19"
   },
   {
@@ -504,6 +550,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-PRATOS-03-30d1e7f422b9815b8778eeec76ba9567"
   },
   {
@@ -524,6 +572,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-PRATOS-04-30d1e7f422b9810b94def70e0c7ae23f"
   },
   {
@@ -544,6 +594,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-01-30d1e7f422b9811f898fc6209f4dff26"
   },
   {
@@ -564,6 +616,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-03-30d1e7f422b981a79bf6d8e5ba95642e"
   },
   {
@@ -584,6 +638,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-06-30d1e7f422b9816cb3ccc7ce9138cb41"
   },
   {
@@ -604,6 +660,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-05-30d1e7f422b98187846de127ee20cb1b"
   },
   {
@@ -624,6 +682,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-PRATOS-01-30d1e7f422b981cf825be753740ad76f"
   },
   {
@@ -644,6 +704,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-SPEZIA-CASA-ADS-30d1e7f422b981f6b419d4ef0ba13d97"
   },
   {
@@ -664,6 +726,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-SPEZIA-CASA-30d1e7f422b981bbb442ecfb246299eb"
   },
   {
@@ -684,6 +748,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-04-30d1e7f422b981ebb8f7eece66355663"
   },
   {
@@ -704,6 +770,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/SRW-APTO-PI-ARRAS-30d1e7f422b98146afafe6b26076c240"
   },
   {
@@ -724,6 +792,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/FORMADORES-DE-MERCADO-IMERS-O-30d1e7f422b981eca010e9aacd6cd48f"
   },
   {
@@ -744,6 +814,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-PEDRA-PAREDE-30d1e7f422b9818eb49ff4f595f03867"
   },
   {
@@ -764,6 +836,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-PEDRA-PAREDE-AD-30d1e7f422b98198a9aee571f5d97b44"
   },
   {
@@ -784,6 +858,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CLINICORP-TIMELINE-30d1e7f422b9811ba79afe29b6502c5b"
   },
   {
@@ -804,6 +880,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-VIN-LICO-X-LAMINADO-30d1e7f422b9817ebffdf3dc34138d5b"
   },
   {
@@ -824,6 +902,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-CRECHE-30d1e7f422b981d6bc24db35b92337ee"
   },
   {
@@ -844,6 +924,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-ADS-01-30d1e7f422b98130b88effb41b6a889d"
   },
   {
@@ -864,6 +946,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-ADS-05-30d1e7f422b981d589fbe1f165609a26"
   },
   {
@@ -884,6 +968,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-ADS-03-30d1e7f422b981e3860efadf34cb57c5"
   },
   {
@@ -904,6 +990,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-ADS-04-30d1e7f422b981318f06e83ecd66a348"
   },
   {
@@ -924,6 +1012,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-ADS-02-30d1e7f422b981908014d52628ca1c00"
   },
   {
@@ -944,6 +1034,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CONVITE-12-1-30d1e7f422b981eb9a22f9a1e954af36"
   },
   {
@@ -964,6 +1056,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-01-30d1e7f422b9812db9f4e355c7f09833"
   },
   {
@@ -984,6 +1078,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-04-30d1e7f422b9819692efe4925ffc73e5"
   },
   {
@@ -1004,6 +1100,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-06-30d1e7f422b9814fabbcdeb81c45a9ae"
   },
   {
@@ -1024,6 +1122,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-02-30d1e7f422b981e39df5ca6164a4c83d"
   },
   {
@@ -1044,6 +1144,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-VLOG-30d1e7f422b981939648e74ab7d6b4ed"
   },
   {
@@ -1064,6 +1166,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-05-30d1e7f422b9815ca3b4db710d2b6eb2"
   },
   {
@@ -1084,6 +1188,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-03-30d1e7f422b981158ad8d22d8521124b"
   },
   {
@@ -1104,6 +1210,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-SORTEIO-30d1e7f422b9817f8e1feda257d398ad"
   },
   {
@@ -1124,6 +1232,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-CONVITE-30d1e7f422b9812da3c7de9a9757f528"
   },
   {
@@ -1142,6 +1252,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-TV-3101e7f422b980a5b330d925b8b44cf8"
   },
   {
@@ -1162,6 +1274,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-CASAR-O-EP-01-3101e7f422b98036a064c1e45c91e149"
   },
   {
@@ -1182,6 +1296,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-VIDEO-02-3101e7f422b9806d8c7eeffcd57d8411"
   },
   {
@@ -1202,6 +1318,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-VIDEO-01-3101e7f422b98073b624caf3c6235efd"
   },
   {
@@ -1222,6 +1340,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-ESTACIONAMENTO-3101e7f422b9803c852cefcaa7081ab8"
   },
   {
@@ -1242,6 +1362,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-PIKACHU-30d1e7f422b981fc8741f2cf130a1987"
   },
   {
@@ -1262,6 +1384,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-FEIR-O-3181e7f422b980fdadfac39ea4d966ad"
   },
   {
@@ -1282,6 +1406,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-CASAR-O-EP-04-3151e7f422b980da8c66d6316ae0236f"
   },
   {
@@ -1302,6 +1428,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-02-3201e7f422b98033af2de52eea44b48d"
   },
   {
@@ -1322,6 +1450,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-05-3201e7f422b980859fa5e4f84ad55a5b"
   },
   {
@@ -1342,6 +1472,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-04-3201e7f422b98025a4a1d866356b32bf"
   },
   {
@@ -1362,6 +1494,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-03-31f1e7f422b980b9a664cde51de72bd6"
   },
   {
@@ -1382,6 +1516,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-01-31f1e7f422b980d7a21fc6492e961442"
   },
   {
@@ -1402,6 +1538,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-HIGHLIGHT-31f1e7f422b980e8a5a0d001a8616885"
   },
   {
@@ -1422,6 +1560,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-DEPOIMENTO-01-31e1e7f422b98035a224d6089d92657d"
   },
   {
@@ -1442,6 +1582,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-04-31e1e7f422b9802b8da8ff73da4fd9de"
   },
   {
@@ -1462,6 +1604,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-03-31e1e7f422b98019a290c54a2f573b99"
   },
   {
@@ -1482,6 +1626,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-02-31e1e7f422b980f3a786f6ac57e9f04f"
   },
   {
@@ -1502,6 +1648,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-01-31e1e7f422b9803ba205e90759be939f"
   },
   {
@@ -1522,6 +1670,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-FEED-01-31f1e7f422b980abb334c7ad350a0aa2"
   },
   {
@@ -1542,6 +1692,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-01-3251e7f422b980f0bf52d5b6cc8a492d"
   },
   {
@@ -1562,6 +1714,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-VIDEO-05-3171e7f422b9801aa6f2dbc919d6184f"
   },
   {
@@ -1582,6 +1736,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CORES-3151e7f422b980498465ebcbbbc7fccc"
   },
   {
@@ -1602,6 +1758,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-FPV-30d1e7f422b981a9b403de8c9cfa0ff5"
   },
   {
@@ -1622,6 +1780,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-HIGHLIGHT-3201e7f422b98041a7d4c17d852b50db"
   },
   {
@@ -1642,6 +1802,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-DOCES-E-J-IAS-32c1e7f422b9806dbc2ec0e6bbffb2d6"
   },
   {
@@ -1662,6 +1824,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-MINI-VLOG-BIJ-IAS-3251e7f422b9804f9b92effb9ede393b"
   },
   {
@@ -1682,6 +1846,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-BACKSTAGE-3251e7f422b9804c9008f6224adefbb6"
   },
   {
@@ -1702,6 +1868,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-VIDEO-SOFA-3251e7f422b9807dab97c512c8c7a209"
   },
   {
@@ -1722,6 +1890,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-VIDEO-OCULOS-3251e7f422b980939cd2e4ad3917f0aa"
   },
   {
@@ -1742,6 +1912,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-VIDEO-OVO-DE-PASCOA-3251e7f422b980999fd1e6a598be173a"
   },
   {
@@ -1762,6 +1934,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-05-3251e7f422b9805ab994ff28062a2f41"
   },
   {
@@ -1782,6 +1956,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-04-3251e7f422b980b78d86e91fc6ac8eaa"
   },
   {
@@ -1802,6 +1978,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-02-3251e7f422b98023b62bfb729d5ba2e0"
   },
   {
@@ -1822,6 +2000,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-03-3251e7f422b9803c9e81cf22f3862058"
   },
   {
@@ -1842,6 +2022,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-DEPOIMENTO-02-31e1e7f422b98042bca0e2387b446540"
   },
   {
@@ -1862,6 +2044,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-05-3251e7f422b980b8bb31c7c3d8088e42"
   },
   {
@@ -1882,6 +2066,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-04-3251e7f422b980889ea6d4ecc8aefab8"
   },
   {
@@ -1902,6 +2088,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-03-3251e7f422b9807c8f40eeae3ac0ed53"
   },
   {
@@ -1922,6 +2110,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-02-3251e7f422b980b29588c2b687566d48"
   },
   {
@@ -1942,6 +2132,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-01-3251e7f422b98017ac5deb2b1e37448e"
   },
   {
@@ -1962,6 +2154,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-HYROX-3301e7f422b98043b48fc20c1ca60b96"
   },
   {
@@ -1982,6 +2176,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-PEDRA-SANTORINI-32c1e7f422b98034b90fe71f47ffc46a"
   },
   {
@@ -2002,6 +2198,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-DEPOIMENTO-03-31e1e7f422b98011a40ced4e853c8946"
   },
   {
@@ -2022,6 +2220,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CORTE-PODCAST-02-3331e7f422b9808781b8e6462ffc8e75"
   },
   {
@@ -2042,6 +2242,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CORTE-PODCAST-01-3331e7f422b980ed93e1cb3483d9af49"
   },
   {
@@ -2062,6 +2264,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-BOLSAS-SM-33d1e7f422b98037a31fc38a59d18b63"
   },
   {
@@ -2082,6 +2286,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-TROCA-LOOKS-33d1e7f422b9802e95b4cb64c5a50a84"
   },
   {
@@ -2102,6 +2308,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-GRWM-01-3361e7f422b98099ab9df1a46f4db378"
   },
   {
@@ -2122,6 +2330,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-DEPOIMENTO-04-31e1e7f422b980e1ba16f4b64637c238"
   },
   {
@@ -2142,6 +2352,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-VIDEO-04-3361e7f422b9807885c2c3ec31dd5eaa"
   },
   {
@@ -2162,6 +2374,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-VIDEO-03-3361e7f422b9809e899fe3157fcdc66a"
   },
   {
@@ -2182,6 +2396,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-VIDEO-02-3361e7f422b9803699bfc948cb51d2f1"
   },
   {
@@ -2202,6 +2418,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-VIDEO-01-3361e7f422b980b2b87fede1f72e46bb"
   },
   {
@@ -2222,6 +2440,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-Q-A-3361e7f422b9802f9bb9cfa6ac4dbf40"
   },
   {
@@ -2243,6 +2463,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/FLAVOR-HIGHNIGHT-01-33c1e7f422b98014bab7f311e535adbe"
   },
   {
@@ -2263,6 +2485,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-ANUNCIO-04-33c1e7f422b980b6b895f5c9cccaac2d"
   },
   {
@@ -2283,6 +2507,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-ANUNCIO-03-33c1e7f422b9804a9bbcdfbd3e682ee9"
   },
   {
@@ -2303,6 +2529,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-ANUNCIO-02-33c1e7f422b980acac4bfd708beec9cc"
   },
   {
@@ -2323,6 +2551,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-ANUNCIO-01-33c1e7f422b9800a9eb9cf2c67efe405"
   },
   {
@@ -2343,6 +2573,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-VIDEO-BURGERS-33c1e7f422b98091912dcbdcfc051671"
   },
   {
@@ -2363,6 +2595,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PODCAST-ANNE-3361e7f422b9802495d1cc4733463e97"
   },
   {
@@ -2383,6 +2617,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-DEPOIMENTO-05-31e1e7f422b98050b78acff6f5564456"
   },
   {
@@ -2403,6 +2639,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CORTE-PODCAST-ANNE-3411e7f422b9809cac92f085db88819d"
   },
   {
@@ -2423,6 +2661,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-GANCHO-CTA-DEPOIMENTOS-3431e7f422b980748779ec73ec7d2e7b"
   },
   {
@@ -2443,6 +2683,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-VIDEO-06-3411e7f422b9807e8013d63827e7f5d9"
   },
   {
@@ -2463,6 +2705,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-VIDEO-05-3411e7f422b9804390e6e77f47632fa0"
   },
   {
@@ -2483,6 +2727,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-VIDEO-04-3411e7f422b980d98174e37e02405d6c"
   },
   {
@@ -2503,6 +2749,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-VIDEO-03-3411e7f422b9808883c7f50f8b59c8a0"
   },
   {
@@ -2523,6 +2771,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-VIDEO-02-3411e7f422b9800889d1c95a8f06b65f"
   },
   {
@@ -2543,6 +2793,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-VIDEO-01-3411e7f422b98087b8fefbb56a752b1e"
   },
   {
@@ -2563,6 +2815,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-ANIVERS-RIO-33d1e7f422b980bc9f92fa26b02f31e7"
   },
   {
@@ -2583,6 +2837,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-GRWM-02-33d1e7f422b9802f899ffced435bce92"
   },
   {
@@ -2603,6 +2859,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-MINI-INSTITUCIONAL-3421e7f422b980ada798d6b6c8317111"
   },
   {
@@ -2623,6 +2881,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/TAW-LOUSAS-PROFESSOR-CASE-3361e7f422b980ba958acb7f1226d5a3"
   },
   {
@@ -2643,6 +2903,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-TRANSI-O-CARREIRA-3431e7f422b9808199afe492e5f8508c"
   },
   {
@@ -2664,6 +2926,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/FLAVOR-HIGHNIGHT-02-3401e7f422b980a8b2fedac5616a9ff5"
   },
   {
@@ -2684,6 +2948,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-SAVE-THE-DATE-34c1e7f422b980e1be82fcb2a2ffaffa"
   },
   {
@@ -2704,6 +2970,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-ANUNCIO-05-3441e7f422b98017afd7c51b8e42d103"
   },
   {
@@ -2724,6 +2992,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-HYROX-TREIN-O-34f1e7f422b980c7a437df49903e09d4"
   },
   {
@@ -2744,6 +3014,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CORTE-PODCAST-02-3511e7f422b980798b9ce2303796de32"
   },
   {
@@ -2764,6 +3036,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-CASA-PI-ARRAS-34f1e7f422b98044af20d8f3aa24a3af"
   },
   {
@@ -2784,6 +3058,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAMPANHA-DIA-DAS-M-ES-3441e7f422b980c79ff7cac07667fdb5"
   },
   {
@@ -2804,6 +3080,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-ANUNCIO-09-3441e7f422b980c1bcabf4937ccb99fd"
   },
   {
@@ -2824,6 +3102,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-ANUNCIO-07-3441e7f422b9809bb187c92478d013bb"
   },
   {
@@ -2844,6 +3124,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-ANUNCIO-06-3441e7f422b980a5a9fad7dd85948d07"
   },
   {
@@ -2864,6 +3146,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-VIDEO-TV-3521e7f422b98018b359f4d91bf89a5b"
   },
   {
@@ -2884,6 +3168,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-DEPOIMENTO-05-3431e7f422b9804ab9d7e49b85005032"
   },
   {
@@ -2904,6 +3190,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-POLTRONA-3561e7f422b980f28d8bf41dcf219a0b"
   },
   {
@@ -2924,6 +3212,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-LOADING-02-3561e7f422b9809c8c03f1bb91b2a086"
   },
   {
@@ -2944,6 +3234,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-02-3571e7f422b980739313dc4defed0913"
   },
   {
@@ -2964,6 +3256,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-01-3561e7f422b9806fb5c3d99a76d2842e"
   },
   {
@@ -2984,6 +3278,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-FEED-02-3561e7f422b98080a9f6c330adb1e0f3"
   },
   {
@@ -3004,6 +3300,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-FEED-01-3561e7f422b9808aa04df413c3520dd1"
   },
   {
@@ -3024,6 +3322,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-DEPOIMENTO-NEUSA-35b1e7f422b9809dbcd6c00b59c6adce"
   },
   {
@@ -3042,6 +3342,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-ANIVERS-RIOS-3581e7f422b98088bec0ef05f234ae8b"
   },
   {
@@ -3062,6 +3364,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CORTES-03-3561e7f422b980178c13fa0e3e51407a"
   },
   {
@@ -3082,6 +3386,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-LINDEN-35a1e7f422b980359ba0ece9cabda16c"
   },
   {
@@ -3102,6 +3408,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD03-3601e7f422b980689fbafe13c31147d4"
   },
   {
@@ -3122,6 +3430,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD02-3601e7f422b9809ca965e917ec170700"
   },
   {
@@ -3142,6 +3452,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD01-35f1e7f422b9805988f0cd0dcb518245"
   },
   {
@@ -3160,6 +3472,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-CASA-35a1e7f422b980188daff4a1d18131e3"
   },
   {
@@ -3180,6 +3494,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-CROISSANT-3601e7f422b980e28bf0f3eb1849a80a"
   },
   {
@@ -3200,6 +3516,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-TEL-ES-3611e7f422b980cda2d9de8af0e2f345"
   },
   {
@@ -3220,6 +3538,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-STREET-FASHION-3611e7f422b9806386dce146b47f6109"
   },
   {
@@ -3240,6 +3560,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-06-3681e7f422b980cca228d8f07d59625a"
   },
   {
@@ -3260,6 +3582,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-05-3681e7f422b98050aa68cdc2e8c9c8b8"
   },
   {
@@ -3280,6 +3604,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-04-3681e7f422b980a18da9c2823fd48f0d"
   },
   {
@@ -3300,6 +3626,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-03-3681e7f422b980d8b5d4f4a3e839cc83"
   },
   {
@@ -3320,6 +3648,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-02-3661e7f422b9801eb35cee25f516772a"
   },
   {
@@ -3340,6 +3670,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-01-3611e7f422b980a9a9abd8f84434733c"
   },
   {
@@ -3358,6 +3690,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-JORNAL-3661e7f422b9803884ddd0819cf9830a"
   },
   {
@@ -3378,6 +3712,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-BREAKING-NEWS-3641e7f422b9808c87d7d70f20442464"
   },
   {
@@ -3398,6 +3734,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-MINI-INSTITUCIONAL-3611e7f422b980f4a41cd8c41d04a012"
   },
   {
@@ -3418,6 +3756,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-HASHI-3661e7f422b980ca9541deac34c9bc8d"
   },
   {
@@ -3438,6 +3778,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-LOADING-3641e7f422b98059a38af3ac5eb222a9"
   },
   {
@@ -3458,6 +3800,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-HASHI-3611e7f422b980e8bcefd7532dd10c67"
   },
   {
@@ -3478,6 +3822,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-FRALDINHA-3611e7f422b980b2bdf2ca6a07a45abe"
   },
   {
@@ -3498,6 +3844,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-04-3611e7f422b98094bb27e630f29e53d8"
   },
   {
@@ -3518,6 +3866,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-EVENTO-ZIARES-36b1e7f422b980fe8713f44f55c5282b"
   },
   {
@@ -3538,6 +3888,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-SORTEIO-36b1e7f422b980dd9f76f86efa0818e9"
   },
   {
@@ -3558,6 +3910,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-FIU-FIU-36b1e7f422b980e795efd4cf26133c93"
   },
   {
@@ -3578,6 +3932,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-FOTOS-PRATO-36b1e7f422b98022a028c70a67a7a7db"
   },
   {
@@ -3598,6 +3954,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/FLAVOR-HIGHNIGHT-3641e7f422b980879631e2bc04a88bcf"
   },
   {
@@ -3618,6 +3976,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-TARCISIO-3431e7f422b98000b8aad3f64a96c898"
   },
   {
@@ -3638,6 +3998,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/TAW-COMERCIAL-LOUSAS-36b1e7f422b980728c10effc39132e5c"
   },
   {
@@ -3658,6 +4020,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BICHO-URBANO-VIDEO-02-36b1e7f422b980978d4eed9b2b145de4"
   },
   {
@@ -3678,6 +4042,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BICHO-URBANO-VIDEO-01-36b1e7f422b98013b588d2c279c41d6c"
   },
   {
@@ -3698,6 +4064,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-DESFILE-36b1e7f422b980349511ce098e69efc3"
   },
   {
@@ -3718,6 +4086,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-OBRA-A-MARIE-P01-36b1e7f422b980ec89fccc56884e0256"
   },
   {
@@ -3738,6 +4108,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PAULO-VM-A-MARIE-VM-36b1e7f422b98076ab36d88549e1a375"
   },
   {
@@ -3758,6 +4130,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-TOUR-CASA-36e1e7f422b980658170ff1e55371240"
   },
   {
@@ -3778,6 +4152,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-CHAMADA-DIA-DOS-NAMORADOS-36e1e7f422b98004948ac9577404e5d0"
   },
   {
@@ -3798,6 +4174,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-IM-VEL-01-36f1e7f422b9808b9bd9f8ee92eb7c76"
   },
   {
@@ -3816,6 +4194,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-COPA-36f1e7f422b9806cad4ff90a9e432fe4"
   },
   {
@@ -3836,6 +4216,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-MOELA-36b1e7f422b980a3bb01ecdbdf7031e8"
   },
   {
@@ -3856,6 +4238,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-OBRA-A-MARIE-P02-36f1e7f422b980f1a749c6434a2d7223"
   },
   {
@@ -3874,6 +4258,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-APARTAMENTO-02-PI-ARRAS-36f1e7f422b980698163c54763dce9a3"
   },
   {
@@ -3894,6 +4280,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-VIDEO-02-36f1e7f422b9800a83e3ed18d408a397"
   },
   {
@@ -3914,6 +4302,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-VIDEO-01-36f1e7f422b98052aa8defcd6f2cd4c1"
   },
   {
@@ -3934,6 +4324,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-05-3741e7f422b980698b6ef38b44ffb606"
   },
   {
@@ -3954,6 +4346,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-04-3741e7f422b98018b5b8ed90ac6697e0"
   },
   {
@@ -3974,6 +4368,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-03-3741e7f422b98049af18c9ed997500c3"
   },
   {
@@ -3994,6 +4390,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-02-3741e7f422b980e2970fd0e79c151a04"
   },
   {
@@ -4014,6 +4412,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-AD-01-3741e7f422b98050a628f35c06d4dcf2"
   },
   {
@@ -4034,6 +4434,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-PRESENTE-3741e7f422b980b0bfd6fbf9c82b798a"
   },
   {
@@ -4052,6 +4454,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-AVENCAL-36f1e7f422b98054a28de6f2bd4b444b"
   },
   {
@@ -4072,6 +4476,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-APARTAMENTO-03-PICARRAS-36f1e7f422b9807aaa98d3a1738da829"
   },
   {
@@ -4093,6 +4499,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-DEPOIMENTO-LAPIDATO-3611e7f422b980b79421c494ed7c6cc4"
   },
   {
@@ -4113,6 +4521,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-DEMOREEL-3581e7f422b9801aa439c2c91d41125d"
   },
   {
@@ -4133,6 +4543,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/UPLAY-COPA-3761e7f422b980a98dd4f6bd603c1b91"
   },
   {
@@ -4153,6 +4565,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-ANNE-FRENTE-DA-CASA-ROUPA-VERMELHA-3741e7f422b98024b0f7fdb9c4085a42"
   },
   {
@@ -4173,6 +4587,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-SOF-NA-RUA-3741e7f422b9806a8636f9240ae3ac0d"
   },
   {
@@ -4193,6 +4609,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-ESCRITA-NO-ESPELHO-3741e7f422b980d9b834c8893ae1dc07"
   },
   {
@@ -4213,6 +4631,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-ANNE-BAL-ES-3741e7f422b98046867ad2c1ec420e60"
   },
   {
@@ -4233,6 +4653,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-Medo-do-dentista-analogia-a-mem-ria-do-corpo-3741e7f422b980608395fcadde4605ee"
   },
   {
@@ -4253,6 +4675,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-Lentes-em-resina-analogia-a-nova-decora-o-3741e7f422b980e58517dd7a2651d199"
   },
   {
@@ -4273,6 +4697,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-IMPLANTES-MA-3741e7f422b980f3a7bbca55f0832c3e"
   },
   {
@@ -4293,6 +4719,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-Laminado-cer-mico-o-sorriso-que-voc-edita-3741e7f422b980d99e58e816d4a3278d"
   },
   {
@@ -4313,6 +4741,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-Protocolo-Pr-tese-analogia-problema-no-dia-a-dia-3741e7f422b98026aed1e100271f1093"
   },
   {
@@ -4333,6 +4763,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-ALINHADORES-TOALHA-NA-CAMA-3741e7f422b9809fa5caf480f6cce2ba"
   },
   {
@@ -4353,6 +4785,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZKAYA-COPA-37c1e7f422b980168e07c5c966cb4976"
   },
   {
@@ -4373,6 +4807,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-LOOK-LARANJA-3791e7f422b980f7b68ffdde21653fd4"
   },
   {
@@ -4393,6 +4829,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-O-OBVIO-37b1e7f422b980da9e45e581aacb4037"
   },
   {
@@ -4413,6 +4851,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-NEBLINA-36f1e7f422b98024bc00c98dad55fd99"
   },
   {
@@ -4433,6 +4873,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PEDIDO-DE-DESCULPA-37b1e7f422b98036bf43c6eb7601a403"
   },
   {
@@ -4453,6 +4895,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-DOIS-SOF-S-36f1e7f422b980b78b26f0ed345f0060"
   },
   {
@@ -4473,6 +4917,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZKAYA-PRATOS-INDISPENS-VEIS-37c1e7f422b98006bddfcf728f814cd2"
   },
   {
@@ -4493,6 +4939,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZKAYA-PEDIDO-DE-DESCULPA-37c1e7f422b980f0ae01e793b8989db6"
   },
   {
@@ -4513,6 +4961,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZKAYA-PRATO-DOG-FRITO-37c1e7f422b980958725c6d5b0efdb92"
   },
   {
@@ -4533,6 +4983,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEAFRUET-CASAR-O-A-MARIE-37c1e7f422b980dfbd1dd90575687d01"
   },
   {
@@ -4553,6 +5005,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZKAYA-PRATO-BERINGELA-37c1e7f422b98087bf82d76df7ebee3e"
   },
   {
@@ -4571,6 +5025,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-PROMO-QUARTA-36b1e7f422b980a9b0a3dcec86652dd0"
   },
   {
@@ -4591,6 +5047,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-DEPOIMENTO-CELULAR-3831e7f422b98089a7a7ef34f3945314"
   },
   {
@@ -4612,6 +5070,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-DEPOIMENTO-02-3811e7f422b9809b88a6ea8a12a6ff22"
   },
   {
@@ -4633,6 +5093,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-DEPOIMENTO-01-3811e7f422b9804cab42e3bb9613f8d0"
   },
   {
@@ -4653,6 +5115,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/FLAVOR-APRESENTA-O-3801e7f422b980d2bde6c41f2db60727"
   },
   {
@@ -4673,6 +5137,8 @@
    "alt_fim": null,
    "gravado": "2026-06-12",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/FLAVOR-HIGHNIGHT-3811e7f422b980da86fed4ef0e6b7dda"
   },
   {
@@ -4693,6 +5159,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-CASA-3831e7f422b980119e70d997bc9ecebb"
   },
   {
@@ -4713,6 +5181,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEAFRUET-APARTAMENTO-3891e7f422b980c8942fd50811ebe340"
   },
   {
@@ -4733,6 +5203,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEAFRUET-CASA-COR-3881e7f422b9806fbdafc973ed57696f"
   },
   {
@@ -4753,6 +5225,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/AC-CIOTATTOO-FECHAMENTO-COSTAS-38a1e7f422b9802287a9e2e5c8b8f7fd"
   },
   {
@@ -4773,6 +5247,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-ESCOLHA-DE-TECIDO-3881e7f422b9807a92d6e9875c3bfad4"
   },
   {
@@ -4793,6 +5269,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-CAMPANHA-INVERNO-3881e7f422b98031a497f5ea25d840a1"
   },
   {
@@ -4813,6 +5291,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUMECAFETERIA-CROISSANT-38a1e7f422b980e9a641c4f3b27ee4f9"
   },
   {
@@ -4833,6 +5313,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUMECAFETERIA-MINI-TORTA-38a1e7f422b980b58a18c10e5b1e0565"
   },
   {
@@ -4853,6 +5335,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUMECAFETERIA-BROWNIE-38a1e7f422b980918abcc19f0327b31a"
   },
   {
@@ -4873,6 +5357,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CER-MICA-3881e7f422b98039bfaee01edd022306"
   },
   {
@@ -4893,6 +5379,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-DEPOIMENTO-SOBRE-O-EVENTO-DA-A-MARIE-3901e7f422b980839b74d03d17594c17"
   },
   {
@@ -4913,6 +5401,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-CLIENTE-N-O-V-3831e7f422b9808bbd20e6b0ab23487b"
   },
   {
@@ -4933,6 +5423,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-FRUTAS-DA-ESTA-O-3831e7f422b980b3b447e7d869678153"
   },
   {
@@ -4953,6 +5445,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-QUEM-FAZ-3831e7f422b9804b9ddde0af277dc921"
   },
   {
@@ -4973,6 +5467,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-TEL-O-3951e7f422b98010b3c6d29434d18888"
   },
   {
@@ -4993,6 +5489,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-SAVE-THE-DATE-3881e7f422b98044a864cbc013a4bd13"
   },
   {
@@ -5013,6 +5511,8 @@
    "alt_fim": null,
    "gravado": "2026-07-08",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-05-39c1e7f422b98089b3f6e37a3be2666b"
   },
   {
@@ -5033,6 +5533,8 @@
    "alt_fim": null,
    "gravado": "2026-07-08",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-04-39c1e7f422b9807d82a7eb0c69b4737f"
   },
   {
@@ -5053,6 +5555,8 @@
    "alt_fim": null,
    "gravado": "2026-07-08",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-03-39c1e7f422b980d79d7defd364c50d76"
   },
   {
@@ -5073,6 +5577,8 @@
    "alt_fim": null,
    "gravado": "2026-07-08",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-02-39c1e7f422b980e389e7c2d67d52e3a6"
   },
   {
@@ -5093,6 +5599,8 @@
    "alt_fim": null,
    "gravado": "2026-07-08",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-01-39c1e7f422b98092a5fee395defb2f24"
   },
   {
@@ -5113,6 +5621,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-AD-05-ONE-TAKE-39c1e7f422b980c5bc68f1fb855982c7"
   },
   {
@@ -5133,6 +5643,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-AD-04-ONE-TAKE-39c1e7f422b980c29daddf25de97fd2e"
   },
   {
@@ -5153,6 +5665,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-AD-03-ONE-TAKE-39c1e7f422b980b1a8a8fdb4c5b20868"
   },
   {
@@ -5173,6 +5687,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-AD-02-ONE-TAKE-39c1e7f422b98052810fee6b40688abe"
   },
   {
@@ -5193,6 +5709,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-AD-01-ONE-TAKE-39c1e7f422b9800d89b6c527c011feeb"
   },
   {
@@ -5213,6 +5731,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-AMBIENTE-DIA-A-DIA-39c1e7f422b980958a94ddcb64113f68"
   },
   {
@@ -5233,6 +5753,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-BURGER-COMERCIAL-3981e7f422b980cdac9fc3d1407b33b5"
   },
   {
@@ -5253,6 +5775,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-BURGER-DUPLA-3981e7f422b980cf9348eb94f324b1d8"
   },
   {
@@ -5273,6 +5797,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-BURGER-CINZA-3981e7f422b98040b68cc73417232d73"
   },
   {
@@ -5293,6 +5819,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-PANAM-3981e7f422b98094b81ae096a89012bb"
   },
   {
@@ -5313,6 +5841,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-HAMBURGUER-PREP-3981e7f422b980809018c2dbb691b4ce"
   },
   {
@@ -5333,6 +5863,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PEDRO-META-ADS-39f1e7f422b980429dd4e0e1640f5cbd"
   },
   {
@@ -5353,6 +5885,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BICHO-URBANO-ROTEIRO-INSTITUCIONAL-39e1e7f422b980c59a3ad2aa54e80520"
   },
   {
@@ -5373,6 +5907,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-ESCRIT-RIO-RHALEB-BAKR-39c1e7f422b980258aa5d81f4e3ecd68"
   },
   {
@@ -5393,6 +5929,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-CASA-AMIZADE-39c1e7f422b9801ea94df3ed6dad0451"
   },
   {
@@ -5413,6 +5951,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-TERRENO-DUQUESA-DE-CHARTRES-39c1e7f422b9809c9cbeee8f77be8990"
   },
   {
@@ -5433,6 +5973,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PONTO-DE-VISTA-ADIDAS-3a51e7f422b98017a508d36ee4f78e9b"
   },
   {
@@ -5453,6 +5995,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PONTO-DE-VISTA-3a51e7f422b980bbbed5cd303d46516a"
   },
   {
@@ -5473,6 +6017,8 @@
    "alt_fim": null,
    "gravado": "2026-07-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-VIDEO-05-3a31e7f422b980ac95d2f57f10980982"
   },
   {
@@ -5493,6 +6039,8 @@
    "alt_fim": null,
    "gravado": "2026-07-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-VIDEO-04-3a31e7f422b980c599eece7b545a6a6c"
   },
   {
@@ -5513,6 +6061,8 @@
    "alt_fim": null,
    "gravado": "2026-07-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-VIDEO-03-3a31e7f422b980879cccd16434ced5d9"
   },
   {
@@ -5533,6 +6083,8 @@
    "alt_fim": null,
    "gravado": "2026-07-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-VIDEO-02-3a31e7f422b980058e9dc87f3b2c70d0"
   },
   {
@@ -5553,6 +6105,8 @@
    "alt_fim": null,
    "gravado": "2026-07-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-VIDEO-01-3a31e7f422b980c08a8dde8e8ac4a01c"
   },
   {
@@ -5573,6 +6127,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-SITIO-3aa1e7f422b9809994efc8af73764f67"
   },
   {
@@ -5593,6 +6149,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/VERTERE-VIDEO-02-3aa1e7f422b980828f24f0bd3e86df69"
   },
   {
@@ -5613,6 +6171,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/VERTERE-VIDEO-01-3aa1e7f422b980bd949ad9f6a3d67b0d"
   },
   {
@@ -5633,6 +6193,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-CARD-PIO-3ac1e7f422b980969f3dfa7e16f1898d"
   },
   {
@@ -5653,6 +6215,8 @@
    "alt_fim": "2026-09-03T16:00:00.000-03:00",
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/VERTERE-VIDEO-03-3ab1e7f422b98056ac8bfa0f9069aa71"
   },
   {
@@ -5673,6 +6237,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-VIDEO-02-3aa1e7f422b980fdb716f30d370be349"
   },
   {
@@ -5693,6 +6259,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-VIDEO-01-3aa1e7f422b9800289ffd340181f706b"
   },
   {
@@ -5713,6 +6281,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-BEHING-THE-SCENES-3aa1e7f422b980d98845d0f9c019815e"
   },
   {
@@ -5733,6 +6303,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/UNIFORMIZEI-MOTION-3aa1e7f422b980cd9e4ef4cb9b423700"
   },
   {
@@ -5753,6 +6325,8 @@
    "alt_fim": "2026-08-04T10:22:00.000-03:00",
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/DEZARI-ESCOLHER-COR-3aa1e7f422b980ebbe42fcd4be01f12b"
   },
   {
@@ -5774,6 +6348,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/DEZARI-MINI-INSTITUCIONAL-3aa1e7f422b98031b88ec7a015f10b31"
   },
   {
@@ -5794,6 +6370,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-VIDEO-01-3ae1e7f422b980c9a6d8e5e6eb5b94d7"
   },
   {
@@ -5814,6 +6392,8 @@
    "alt_fim": null,
    "gravado": "2026-07-27",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-DI-RIO-DE-OBRA-3ae1e7f422b980f98f32eb0665d70b5b"
   },
   {
@@ -5834,6 +6414,8 @@
    "alt_fim": null,
    "gravado": "2026-07-27",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-TECIDOS-3ae1e7f422b980c883a2c6743b49c52e"
   },
   {
@@ -5854,6 +6436,8 @@
    "alt_fim": null,
    "gravado": "2026-08-03",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PONTO-DE-VISTA-YT-3b11e7f422b9800a84c9d131456d4704"
   },
   {
@@ -5874,6 +6458,8 @@
    "alt_fim": null,
    "gravado": "2026-08-03",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PONTO-DE-VISTA-INSTA-3b31e7f422b980b8b1c0fa750c359f9a"
   },
   {
@@ -5894,6 +6480,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-NA-SUA-CASA-3ae1e7f422b9804aa41af3dcb161a23e"
   },
   {
@@ -5914,6 +6502,8 @@
    "alt_fim": "2026-08-04T13:14:00.000-03:00",
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-EVENTOS-3ae1e7f422b980238306d94b22804457"
   },
   {
@@ -5934,6 +6524,8 @@
    "alt_fim": null,
    "gravado": "2026-07-28",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PODCAST-3ac1e7f422b980ebb16ad67e760f55f1"
   },
   {
@@ -5954,6 +6546,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BU-INSTITUCIONAL-3aa1e7f422b98006bed8fdc99e6a57d2"
   },
   {
@@ -5974,6 +6568,8 @@
    "alt_fim": "2026-08-05T13:06:00.000-03:00",
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-REELS-01-3ae1e7f422b980298e7be27af4a408b5"
   },
   {
@@ -5994,6 +6590,8 @@
    "alt_fim": "2026-08-05T14:22:00.000-03:00",
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-01-3ae1e7f422b98063907bcc42093ce068"
   },
   {
@@ -6014,6 +6612,8 @@
    "alt_fim": "2026-08-11T12:11:00.000-03:00",
    "gravado": null,
    "publicacao": "2026-08-14",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-VIDEO-02-3b01e7f422b980f486f3fdb26d19560e"
   },
   {
@@ -6034,6 +6634,8 @@
    "alt_fim": "2026-08-07T12:00:00.000-03:00",
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-04-3ae1e7f422b980d2b4a1e614987f4745"
   },
   {
@@ -6054,6 +6656,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-REELS-02-3ae1e7f422b980feaaf0f7aa9a7e5309"
   },
   {
@@ -6074,6 +6678,8 @@
    "alt_fim": "2026-08-10T10:00:00.000-03:00",
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-02-3ae1e7f422b98000b2faccd8fde436b3"
   },
   {
@@ -6094,6 +6700,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-PAREDE-3ae1e7f422b980d7b228df5a81649c68"
   },
   {
@@ -6114,6 +6722,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-CONVITE-TORO-HEAT-GAMES-3b51e7f422b9806a87faf4e0f806537a"
   },
   {
@@ -6132,6 +6742,8 @@
    "alt_fim": null,
    "gravado": "2026-08-06",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-MANISFESTO-3b51e7f422b980fa8658d7fb3d94cc03"
   },
   {
@@ -6152,6 +6764,8 @@
    "alt_fim": null,
    "gravado": "2026-07-28",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CORTE-01-PODCAST-3b71e7f422b9808faac8cf436f49e185"
   },
   {
@@ -6172,6 +6786,8 @@
    "alt_fim": null,
    "gravado": "2026-08-10",
    "publicacao": "2026-08-11",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PONTO-DE-VISTA-02-3b91e7f422b980d09a22ea851d58081c"
   },
   {
@@ -6192,6 +6808,8 @@
    "alt_fim": null,
    "gravado": "2026-08-10",
    "publicacao": "2026-08-11",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PONTO-DE-VISTA-01-3b91e7f422b980bcb086cff09fd57672"
   },
   {
@@ -6212,6 +6830,8 @@
    "alt_fim": null,
    "gravado": "2026-08-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-CROISSANT-DE-NUTELLA-3b51e7f422b980b7984ff71c4d662eb3"
   },
   {
@@ -6232,6 +6852,8 @@
    "alt_fim": null,
    "gravado": "2026-08-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-VOC-PEDIU-3b51e7f422b98058addbd04c172197e3"
   },
   {
@@ -6252,6 +6874,8 @@
    "alt_fim": null,
    "gravado": "2026-08-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-APRENDER-A-DIZER-N-O-3b51e7f422b9801fb1dfdc42e0115f87"
   },
   {
@@ -6272,6 +6896,8 @@
    "alt_fim": null,
    "gravado": "2026-08-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-QUEM-FALA-QUEM-OUVE-3b51e7f422b9802a8794e514d43ac181"
   },
   {
@@ -6292,6 +6918,8 @@
    "alt_fim": "2026-08-13T12:18:00.000-03:00",
    "gravado": "2026-08-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-DIETA-3b51e7f422b980da8ac1c4e4b339a169"
   },
   {
@@ -6312,6 +6940,8 @@
    "alt_fim": null,
    "gravado": "2026-08-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-JUTSU-3b51e7f422b980599061c17f3b2b33f0"
   },
   {
@@ -6332,6 +6962,8 @@
    "alt_fim": null,
    "gravado": "2026-08-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-CONVITE-P-COMER-3b51e7f422b980c7a9cdc405798df9db"
   },
   {
@@ -6352,6 +6984,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CORTE-02-3ba1e7f422b980ad92aef0604175585b"
   },
   {
@@ -6372,6 +7006,8 @@
    "alt_fim": null,
    "gravado": "2026-08-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-Est-tudo-certo-com-o-pedido-de-voc-s-3b51e7f422b980ec970ccd72635edfa0"
   },
   {
@@ -6392,6 +7028,8 @@
    "alt_fim": null,
    "gravado": "2026-08-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-CERVEJA-ASAHI-3b51e7f422b98089b7cdc1e6531fc54b"
   },
   {
@@ -6412,6 +7050,8 @@
    "alt_fim": "2026-08-13T12:19:00.000-03:00",
    "gravado": "2026-08-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-CLIENTE-APROVOU-3b51e7f422b98019b885da9ee34c85f1"
   },
   {
@@ -6432,6 +7072,8 @@
    "alt_fim": null,
    "gravado": "2026-08-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-PRATO-DRINK-3b51e7f422b9806186d3f72a88ff1bc5"
   },
   {
@@ -6452,6 +7094,8 @@
    "alt_fim": null,
    "gravado": "2026-08-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-BEHIND-THE-SCENES-3b51e7f422b98035b2f4d75df77234c7"
   },
   {
@@ -6472,6 +7116,8 @@
    "alt_fim": null,
    "gravado": "2026-08-13",
    "publicacao": "2026-08-14",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-YEARBOOK-3bb1e7f422b980d4ae26daf2625e00be"
   },
   {
@@ -6493,6 +7139,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-ANIMA-O-CARD-PIO-3bd1e7f422b980cf88c0d23c6b21094e"
   },
   {
@@ -6513,6 +7161,8 @@
    "alt_fim": null,
    "gravado": "2026-08-12",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-04-3bb1e7f422b9807ca390ecb7094c8ab4"
   },
   {
@@ -6533,6 +7183,8 @@
    "alt_fim": null,
    "gravado": "2026-08-12",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-03-3bb1e7f422b980e69cfffce2eb6b330c"
   },
   {
@@ -6553,6 +7205,8 @@
    "alt_fim": null,
    "gravado": "2026-08-12",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-02-3bb1e7f422b9803a8817e30fdba3125b"
   },
   {
@@ -6573,6 +7227,8 @@
    "alt_fim": null,
    "gravado": "2026-08-12",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-01-3bb1e7f422b980ee8d90e855f2aebf62"
   },
   {
@@ -6593,6 +7249,8 @@
    "alt_fim": null,
    "gravado": "2026-08-18",
    "publicacao": "2026-08-18",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PONTO-DE-VISTA-INSTA-3c01e7f422b980b0b7decf113de07f13"
   },
   {
@@ -6613,6 +7271,8 @@
    "alt_fim": null,
    "gravado": "2026-08-13",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-07-3bb1e7f422b98058ae46fe998dfa1eca"
   },
   {
@@ -6633,6 +7293,8 @@
    "alt_fim": null,
    "gravado": "2026-08-13",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-06-3bb1e7f422b9805c91cad354055a39e9"
   },
   {
@@ -6653,6 +7315,8 @@
    "alt_fim": null,
    "gravado": "2026-08-13",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-05-3bb1e7f422b98075b082e515a4c2b0f1"
   },
   {
@@ -6673,6 +7337,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": "2026-09-02",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-POLTRONA-COPA-3b01e7f422b98009b095f7a580dd5f07"
   },
   {
@@ -6693,6 +7359,8 @@
    "alt_fim": null,
    "gravado": "2026-08-14",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-ADHONEP-3bf1e7f422b980e28d03cf9d05515608"
   },
   {
@@ -6713,6 +7381,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": "2026-09-21",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-FEIRA-3c31e7f422b9801e9be5e9291f799b05"
   },
   {
@@ -6731,6 +7401,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-BATE-BOLA-3c21e7f422b980dda49bce05bce7c706"
   },
   {
@@ -6749,6 +7421,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-TOUR-ESCRIT-RIO-3c21e7f422b980078fb5f145eb14efbd"
   },
   {
@@ -6770,6 +7444,8 @@
    "alt_fim": null,
    "gravado": "2026-08-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-GRANADA-RUN-3bf1e7f422b9800d8ff5c68120c9037b"
   },
   {
@@ -6790,6 +7466,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-FEBRATEX-3c31e7f422b9804db1c8d9b687077222"
   },
   {
@@ -6810,6 +7488,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-MALWEE-VISITA-3c31e7f422b9804191efde9c5a1af024"
   },
   {
@@ -6831,6 +7511,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MAlWEE-FEBRATEX-3c71e7f422b98084829ee1cac1c45148"
   },
   {
@@ -6851,6 +7533,8 @@
    "alt_fim": "2026-08-28T01:28:00.000-03:00",
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-VOC-V-60-SEGUNDOS-3c81e7f422b980b1a2dcd50e240aee84"
   },
   {
@@ -6871,6 +7555,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PODER-DO-COLOR-GRADING-3c81e7f422b980e4b162c244622cbf74"
   },
   {
@@ -6891,6 +7577,8 @@
    "alt_fim": "2026-08-26T16:40:00.000-03:00",
    "gravado": "2026-08-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-Bon-3c71e7f422b9804bb150d8844f10fb89"
   },
   {
@@ -6911,6 +7599,8 @@
    "alt_fim": null,
    "gravado": "2026-08-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-Deixa-eu-adivinhar-vers-o-emagrecimento-3c71e7f422b980649a59de722a6b89a7"
   },
   {
@@ -6931,6 +7621,8 @@
    "alt_fim": null,
    "gravado": "2026-08-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-Aquela-cal-a-que-j-foi-confort-vel-3c71e7f422b980a3b49bcfc6fc78eb86"
   },
   {
@@ -6951,6 +7643,8 @@
    "alt_fim": "2026-08-26T16:40:00.000-03:00",
    "gravado": "2026-08-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-Existe-janela-de-tempo-para-tratar-3c71e7f422b9800d9aa7d31526712a29"
   },
   {
@@ -6971,6 +7665,8 @@
    "alt_fim": null,
    "gravado": "2026-08-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-TRATAMENTO-X-IMPLANTE-3c71e7f422b98050a0a6dece6a2ea697"
   },
   {
@@ -6991,6 +7687,8 @@
    "alt_fim": null,
    "gravado": "2026-08-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-N-o-sorte-acompanhamento-3c71e7f422b980c89897d07e30f38546"
   },
   {
@@ -7011,6 +7709,8 @@
    "alt_fim": "2026-08-26T16:40:00.000-03:00",
    "gravado": "2026-08-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-DEIXA-EU-ADIVINHA-3c71e7f422b9802b95adf43783a1c703"
   },
   {
@@ -7031,6 +7731,8 @@
    "alt_fim": null,
    "gravado": "2026-08-26",
    "publicacao": "2026-08-27",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-03-3c91e7f422b9808ca840c3e9978f43e7"
   },
   {
@@ -7051,6 +7753,8 @@
    "alt_fim": null,
    "gravado": "2026-08-26",
    "publicacao": "2026-08-27",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-02-3c91e7f422b98051a3ebdf0e16a25191"
   },
   {
@@ -7071,6 +7775,8 @@
    "alt_fim": null,
    "gravado": "2026-08-26",
    "publicacao": "2026-08-27",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-01-3c91e7f422b9802cadb6c1fb460e2bc8"
   },
   {
@@ -7091,6 +7797,8 @@
    "alt_fim": "2026-08-26T18:30:00.000-03:00",
    "gravado": "2026-08-21",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-M-veis-Jadrilar-chegandox-3c71e7f422b980fcbcd0e7e165b54e0c"
   },
   {
@@ -7111,6 +7819,8 @@
    "alt_fim": null,
    "gravado": "2026-08-19",
    "publicacao": "2026-08-28",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PODCAST-LAPIDATO-3c71e7f422b980a6b2a2c0264c08ebd1"
   },
   {
@@ -7131,6 +7841,8 @@
    "alt_fim": null,
    "gravado": "2026-08-21",
    "publicacao": "2026-09-15",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-TERRA-ALTA-3c71e7f422b98043aba9c03268c94534"
   },
   {
@@ -7151,6 +7863,8 @@
    "alt_fim": null,
    "gravado": "2026-08-21",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-A-torneira-que-n-o-cabe-3bf1e7f422b981479215e236a1aca2dc"
   },
   {
@@ -7171,6 +7885,8 @@
    "alt_fim": null,
    "gravado": "2026-08-27",
    "publicacao": "2026-09-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-APTO-PI-ARRAS-3ca1e7f422b980d297f3f1439354332f"
   },
   {
@@ -7191,6 +7907,8 @@
    "alt_fim": null,
    "gravado": "2026-08-25",
    "publicacao": "2026-09-04",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-PEDRA-FERRO-MOLEDO-BLACK-3c81e7f422b9807d8deaeb904542f1fb"
   },
   {
@@ -7211,6 +7929,8 @@
    "alt_fim": null,
    "gravado": "2026-08-28",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-DEP-SITO-3ce1e7f422b98060a728c8051b4636b9"
   },
   {
@@ -7231,6 +7951,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PODER-DO-COLOR-GRADING-3c81e7f422b980329b53f0427b753e74"
   },
   {
@@ -7251,6 +7973,8 @@
    "alt_fim": null,
    "gravado": "2026-08-31",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-V-DEO-PEDRO-AMAZON-3bb1e7f422b980f5afd4f6af9c3c0e0a"
   },
   {
@@ -7271,6 +7995,8 @@
    "alt_fim": "2026-09-08T10:30:00.000-03:00",
    "gravado": "2026-09-01",
    "publicacao": "2026-09-07",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-BOTECO-ASI-TICO-3ce1e7f422b9808ab800fba7d736889c"
   },
   {
@@ -7291,6 +8017,8 @@
    "alt_fim": null,
    "gravado": "2026-09-01",
    "publicacao": "2026-09-07",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-EDUCA-O-MERCADO-3bb1e7f422b9800f9f3df036230ab1ea"
   },
   {
@@ -7312,6 +8040,8 @@
    "alt_fim": "2026-09-04T21:08:00.000-03:00",
    "gravado": "2026-09-03",
    "publicacao": "2026-09-05",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-SHOWROOM-INAUGURA-O-3d11e7f422b98023a096f8e8ce0da448"
   },
   {
@@ -7332,6 +8062,8 @@
    "alt_fim": "2026-09-29T10:19:00.000-03:00",
    "gravado": "2026-09-03",
    "publicacao": "2026-09-08",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-SHOWROOM-3d11e7f422b980f388e3d8bca0d9646a"
   },
   {
@@ -7352,6 +8084,8 @@
    "alt_fim": null,
    "gravado": "2026-09-03",
    "publicacao": "2026-09-10",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-FEIR-O-3d01e7f422b980b68ef2c73369663c58"
   },
   {
@@ -7372,6 +8106,8 @@
    "alt_fim": null,
    "gravado": "2026-09-10",
    "publicacao": "2026-09-12",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-FEIRA-CONSTRUIR-AI-3d71e7f422b980c9b95effaba381eb00"
   },
   {
@@ -7392,6 +8128,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": "2026-09-15",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-DIA-DO-CLIENTE-3d71e7f422b98032bfbdcfb697eef352"
   },
   {
@@ -7412,6 +8150,8 @@
    "alt_fim": "2026-09-14T09:31:00.000-03:00",
    "gravado": "2026-09-09",
    "publicacao": "2026-09-15",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-FER-02-3d61e7f422b980e48b71d7e1cc78d6f6"
   },
   {
@@ -7432,6 +8172,8 @@
    "alt_fim": null,
    "gravado": "2026-09-09",
    "publicacao": "2026-09-15",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-MONI-01-3d61e7f422b9801ea13aeab3031cd63e"
   },
   {
@@ -7452,6 +8194,8 @@
    "alt_fim": null,
    "gravado": "2026-09-09",
    "publicacao": "2026-09-15",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-MONI-02-3d61e7f422b980248c1debe0ab883247"
   },
   {
@@ -7472,6 +8216,8 @@
    "alt_fim": "2026-09-11T17:22:00.000-03:00",
    "gravado": "2026-09-09",
    "publicacao": "2026-09-15",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-FER-03-3d61e7f422b980eda1e0eb0a21c5e6ba"
   },
   {
@@ -7492,6 +8238,8 @@
    "alt_fim": "2026-09-11T17:27:00.000-03:00",
    "gravado": "2026-09-09",
    "publicacao": "2026-09-15",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-FER-01-3d61e7f422b9809aa281da7cc1e30077"
   },
   {
@@ -7512,6 +8260,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": "2026-09-16",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-08-3dd1e7f422b980438977cc2a11912374"
   },
   {
@@ -7532,6 +8282,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": "2026-09-16",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-07-3dd1e7f422b98092b787f16eed2c9063"
   },
   {
@@ -7552,6 +8304,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": "2026-09-16",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-06-3dd1e7f422b980b184dedbf05ce8031f"
   },
   {
@@ -7572,6 +8326,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": "2026-09-16",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-05-3dd1e7f422b980358c1be6bbba8bdc3d"
   },
   {
@@ -7592,6 +8348,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": "2026-09-16",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-04-3dd1e7f422b9801c8905d0b20e892c12"
   },
   {
@@ -7612,6 +8370,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": "2026-09-16",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-03-3dd1e7f422b9803c8a2acfa271ffd671"
   },
   {
@@ -7632,6 +8392,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": "2026-09-16",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-02-3dd1e7f422b9803db153ccc2ecf97915"
   },
   {
@@ -7652,6 +8414,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": "2026-09-16",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-01-3dd1e7f422b98035a8daf0d706a9aa4a"
   },
   {
@@ -7672,6 +8436,8 @@
    "alt_fim": null,
    "gravado": "2026-09-02",
    "publicacao": "2026-09-17",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-ONE-TAKES-3d71e7f422b9809a979cec0e26e758e9"
   },
   {
@@ -7692,6 +8458,8 @@
    "alt_fim": "2026-09-29T08:26:00.000-03:00",
    "gravado": "2026-09-02",
    "publicacao": "2026-09-17",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-SOBRE-A-MABOOH-3d61e7f422b980c88156de2ef55e41d3"
   },
   {
@@ -7712,6 +8480,8 @@
    "alt_fim": "2026-09-14T09:55:00.000-03:00",
    "gravado": "2026-09-02",
    "publicacao": "2026-09-17",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-BACKSTAGE-3d61e7f422b980f79994ed49e2fb042f"
   },
   {
@@ -7732,6 +8502,8 @@
    "alt_fim": null,
    "gravado": "2026-09-02",
    "publicacao": "2026-09-17",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-LOOK-COMING-SOON-3d11e7f422b98027907cf7f8a49c6a78"
   },
   {
@@ -7753,6 +8525,8 @@
    "alt_fim": "2026-09-10T15:42:00.000-03:00",
    "gravado": "2026-09-02",
    "publicacao": "2026-09-18",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-LOOKS-VERTICAIS-COLE-O-BASE-3d11e7f422b98019bfabe439bf1ad099"
   },
   {
@@ -7774,6 +8548,8 @@
    "alt_fim": "2026-09-16T09:17:00.000-03:00",
    "gravado": "2026-09-02",
    "publicacao": "2026-09-21",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-SUSPENSE-DE-MARCA-3d11e7f422b980daa990d2133d66027d"
   },
   {
@@ -7795,6 +8571,8 @@
    "alt_fim": "2026-09-10T15:02:00.000-03:00",
    "gravado": "2026-09-02",
    "publicacao": "2026-09-18",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-LOOKS-VERTICAIS-COLE-O-RAIZES-3d11e7f422b98038bad2dba40a4769c7"
   },
   {
@@ -7815,6 +8593,8 @@
    "alt_fim": null,
    "gravado": "2026-09-02",
    "publicacao": "2026-09-17",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-LOOK-NOVO-3d11e7f422b98097916ccbef1f490073"
   },
   {
@@ -7835,6 +8615,8 @@
    "alt_fim": null,
    "gravado": "2026-09-11",
    "publicacao": "2026-09-21",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-V-DEO-APPLE-3d71e7f422b980309284e95e912560d4"
   },
   {
@@ -7855,6 +8637,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": "2026-09-21",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-11-3e21e7f422b9804689fef6ef5902e7dd"
   },
   {
@@ -7875,6 +8659,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": "2026-09-21",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-12-3e21e7f422b980d49ec0f58319186b24"
   },
   {
@@ -7895,6 +8681,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": "2026-09-21",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-10-3e21e7f422b980b18546f89e40999c25"
   },
   {
@@ -7915,6 +8703,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": "2026-09-21",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AD-09-3e21e7f422b980818a30c57ccd1f94b7"
   },
   {
@@ -7935,6 +8725,8 @@
    "alt_fim": "2026-09-22T19:35:00.000-03:00",
    "gravado": "2026-09-17",
    "publicacao": "2026-09-24",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-APTO-PRONTO-3e01e7f422b980a59597dd33606a45bf"
   },
   {
@@ -7953,6 +8745,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-THE-ART-OF-DETAILS-3c81e7f422b980668584f51f0724a76f"
   },
   {
@@ -7973,6 +8767,8 @@
    "alt_fim": "2026-09-24T08:49:00.000-03:00",
    "gravado": "2026-09-18",
    "publicacao": "2026-09-25",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-O-que-a-Glar-faz-3e01e7f422b980518058d53220ea828e"
   },
   {
@@ -7993,6 +8789,8 @@
    "alt_fim": "2026-09-24T12:33:00.000-03:00",
    "gravado": "2026-09-18",
    "publicacao": "2026-09-25",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-Tr-s-pontos-para-conferir-antes-de-fechar-o-pedido-3e01e7f422b980a7908ff1b40a0b659a"
   },
   {
@@ -8013,6 +8811,8 @@
    "alt_fim": "2026-09-24T08:53:00.000-03:00",
    "gravado": "2026-09-18",
    "publicacao": "2026-09-25",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-Da-m-quina-ao-rolo-3e01e7f422b9809dbf49dda88e661027"
   },
   {
@@ -8033,6 +8833,8 @@
    "alt_fim": null,
    "gravado": "2026-09-18",
    "publicacao": "2026-09-25",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-A-largura-na-pr-tica-3e01e7f422b98020b060d7eef6df6305"
   },
   {
@@ -8053,6 +8855,8 @@
    "alt_fim": "2026-10-02T17:43:00.000-03:00",
    "gravado": "2026-09-25",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-AD-03-3e91e7f422b98064b111c41005815a53"
   },
   {
@@ -8073,6 +8877,8 @@
    "alt_fim": "2026-10-02T17:43:00.000-03:00",
    "gravado": "2026-09-25",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-AD-01-3e91e7f422b9805e83e0d0a7ebe897e1"
   },
   {
@@ -8093,6 +8899,8 @@
    "alt_fim": null,
    "gravado": "2026-09-30",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-PROMO-O-07-3ec1e7f422b9802cac90d22ecc0d76c5"
   },
   {
@@ -8113,6 +8921,8 @@
    "alt_fim": null,
    "gravado": "2026-09-30",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-PROMO-O-08-3ec1e7f422b9803eaba6e74a7d73f23d"
   },
   {
@@ -8133,6 +8943,8 @@
    "alt_fim": null,
    "gravado": "2026-09-30",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-PROMO-O-06-3ec1e7f422b98078a9e3c513527ce677"
   },
   {
@@ -8153,6 +8965,8 @@
    "alt_fim": null,
    "gravado": "2026-09-30",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-PROMO-O-05-3ec1e7f422b980589d6ce3776a160723"
   },
   {
@@ -8173,6 +8987,8 @@
    "alt_fim": null,
    "gravado": "2026-09-30",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-PROMO-O-04-3ec1e7f422b98074a686cfa21e2a459d"
   },
   {
@@ -8193,6 +9009,8 @@
    "alt_fim": null,
    "gravado": "2026-09-30",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-PROMO-O-03-3ec1e7f422b980d38eafc37919b9d0cf"
   },
   {
@@ -8213,6 +9031,8 @@
    "alt_fim": null,
    "gravado": "2026-09-30",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-PROMO-O-02-3ec1e7f422b9809190a2dce3572209b0"
   },
   {
@@ -8233,6 +9053,8 @@
    "alt_fim": null,
    "gravado": "2026-09-30",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-PROMO-O-01-3ec1e7f422b980128bbefee26521b2af"
   },
   {
@@ -8253,6 +9075,8 @@
    "alt_fim": "2026-10-05T17:57:00.000-03:00",
    "gravado": "2026-09-22",
    "publicacao": "2026-10-02",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-ASSINATURA-DE-CAF-3e91e7f422b980a5a7fff55a1c23e30d"
   },
   {
@@ -8273,6 +9097,8 @@
    "alt_fim": null,
    "gravado": "2026-09-29",
    "publicacao": "2026-10-05",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CUSTO-AGENDAMENTO-3ec1e7f422b9800ba740d4a7b1b60b4c"
   },
   {
@@ -8293,6 +9119,8 @@
    "alt_fim": null,
    "gravado": "2026-09-29",
    "publicacao": "2026-10-05",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CL-NICA-CRESCE-3ec1e7f422b980d1a905ea19906875f7"
   },
   {
@@ -8313,6 +9141,8 @@
    "alt_fim": null,
    "gravado": "2026-09-17",
    "publicacao": "2026-10-05",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-1-CENA-10-PLANOS-3d71e7f422b98023a820f59db7e548b5"
   },
   {
@@ -8333,6 +9163,8 @@
    "alt_fim": "2026-10-07T20:26:00.000-03:00",
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-ALTERA-O-SOBRE-A-MABOOH-3ed1e7f422b9807d8523d219364c0338"
   },
   {
@@ -8353,6 +9185,8 @@
    "alt_fim": "2026-10-04T19:26:00.000-03:00",
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-ALTERA-O-BACKSTAGE-3ed1e7f422b98062bef6cb8e33b3a5bc"
   },
   {
@@ -8373,6 +9207,8 @@
    "alt_fim": "2026-10-04T19:41:00.000-03:00",
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-ALTERA-O-ONE-TAKE-3ed1e7f422b980238de8c0a339f9cdeb"
   },
   {
@@ -8393,6 +9229,8 @@
    "alt_fim": null,
    "gravado": "2026-10-01",
    "publicacao": "2026-10-08",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-MAJORI-COLAB-3ec1e7f422b9804091caf18c1f1e32be"
   },
   {
@@ -8413,6 +9251,8 @@
    "alt_fim": "2026-10-09T17:37:00.000-03:00",
    "gravado": "2026-09-29",
    "publicacao": "2026-10-06",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-NA-COZINHA-3ec1e7f422b980be9485fe967ea071e7"
   },
   {
@@ -8433,6 +9273,8 @@
    "alt_fim": null,
    "gravado": "2026-10-01",
    "publicacao": "2026-10-08",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-COLCH-ES-3ec1e7f422b9801dbbd4fb35f64cefd8"
   },
   {
@@ -8453,6 +9295,8 @@
    "alt_fim": "2026-10-07T19:00:00.000-03:00",
    "gravado": "2026-09-25",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-CL-NICA-3e91e7f422b980c7aae4fba9c9004da7"
   },
   {
@@ -8473,6 +9317,8 @@
    "alt_fim": "2026-10-07T19:00:00.000-03:00",
    "gravado": "2026-09-25",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-CLIENTE-EM-CL-NICA-3e91e7f422b980ad997bcdc3e4275d73"
   },
   {
@@ -8493,6 +9339,8 @@
    "alt_fim": "2026-10-07T19:29:00.000-03:00",
    "gravado": "2026-09-25",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-AD-04-3e91e7f422b980af9140db055d552483"
   },
   {
@@ -8513,6 +9361,8 @@
    "alt_fim": "2026-10-07T19:29:00.000-03:00",
    "gravado": "2026-09-25",
    "publicacao": "2026-10-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-AD-02-3e91e7f422b98042bc20fd2c9ef9b00a"
   },
   {
@@ -8533,6 +9383,8 @@
    "alt_fim": "2026-10-07T18:14:00.000-03:00",
    "gravado": "2026-09-24",
    "publicacao": "2026-09-30",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/DEZARI-O-QUE-A-DEZARI-N-O-FAZ-3e91e7f422b980d3b1b5d71d7ab932b8"
   },
   {
@@ -8553,6 +9405,8 @@
    "alt_fim": "2026-10-07T18:26:00.000-03:00",
    "gravado": "2026-10-01",
    "publicacao": "2026-10-09",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-MESA-STOP-MOTION-3ec1e7f422b98063ae15f207be355937"
   },
   {
@@ -8573,6 +9427,8 @@
    "alt_fim": "2026-10-07T18:33:00.000-03:00",
    "gravado": "2026-10-01",
    "publicacao": "2026-10-09",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-PREPARO-PRATO-3ec1e7f422b980d9af20c052ee8ef234"
   },
   {
@@ -8594,6 +9450,8 @@
    "alt_fim": null,
    "gravado": "2026-10-06",
    "publicacao": "2026-10-13",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-Mini-Institucional-3ec1e7f422b980cd91e6e68eb04738b8"
   },
   {
@@ -8614,6 +9472,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": "2026-10-13",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-EVOLVE-PROJETO-3f31e7f422b980bd9a17f8b46c6f4a0a"
   },
   {
@@ -8634,6 +9494,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": "2026-10-13",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-DETALHES-A-MARIE-3f31e7f422b9800cbba4c4738d70392e"
   },
   {
@@ -8654,6 +9516,8 @@
    "alt_fim": "2026-10-16T19:10:00.000-03:00",
    "gravado": "2026-10-06",
    "publicacao": "2026-10-12",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PROMA-CONVITE-SICREDI-3f31e7f422b9803aa27cf1642032592b"
   },
   {
@@ -8674,6 +9538,8 @@
    "alt_fim": null,
    "gravado": "2026-10-07",
    "publicacao": "2026-10-15",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-VISITA-NAS-OBRAS-3f31e7f422b9806399c3e6a056d5aaac"
   },
   {
@@ -8694,6 +9560,8 @@
    "alt_fim": null,
    "gravado": "2026-10-13",
    "publicacao": "2026-10-20",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-05-3ff1e7f422b9808b95e7c258d1b9a280"
   },
   {
@@ -8714,6 +9582,8 @@
    "alt_fim": null,
    "gravado": "2026-10-13",
    "publicacao": "2026-10-20",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-04-3ff1e7f422b98066ae77d09b05b151b7"
   },
   {
@@ -8734,6 +9604,8 @@
    "alt_fim": null,
    "gravado": "2026-10-13",
    "publicacao": "2026-10-20",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-03-3ff1e7f422b98051b592e780f371bb0c"
   },
   {
@@ -8754,6 +9626,8 @@
    "alt_fim": null,
    "gravado": "2026-10-13",
    "publicacao": "2026-10-20",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-02-3ff1e7f422b98083ada5f98659af49f2"
   },
   {
@@ -8774,6 +9648,8 @@
    "alt_fim": null,
    "gravado": "2026-10-13",
    "publicacao": "2026-10-20",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AD-01-3ff1e7f422b9803090b1f2983e93751a"
   },
   {
@@ -8794,6 +9670,8 @@
    "alt_fim": "2026-10-22T15:05:00.000-03:00",
    "gravado": "2026-10-14",
    "publicacao": "2026-10-20",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-LAN-AMENTO-3fe1e7f422b98009a2b7d44cf1aa7cc2"
   },
   {
@@ -8814,6 +9692,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": "2026-10-13",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-DETALHES-EVOLVE-2-3f31e7f422b98014b790d3cf84462481"
   },
   {
@@ -8834,6 +9714,8 @@
    "alt_fim": null,
    "gravado": "2026-10-01",
    "publicacao": "2026-10-09",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-LENDO-COMENT-RIOS-3ec1e7f422b98016b3cac2545fa178b1"
   },
   {
@@ -8854,6 +9736,8 @@
    "alt_fim": null,
    "gravado": "2026-09-30",
    "publicacao": "2026-10-15",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-O-QUE-CHEGOU-HOJE-3ec1e7f422b98061b39fc0d52965dc8f"
   },
   {
@@ -8874,6 +9758,8 @@
    "alt_fim": null,
    "gravado": "2026-09-30",
    "publicacao": "2026-10-15",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-CONVITE-3ec1e7f422b980698792e6efa6f33cd1"
   },
   {
@@ -8894,6 +9780,8 @@
    "alt_fim": null,
    "gravado": "2026-10-19",
    "publicacao": "2026-10-30",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PROMA-REAL-VIDROS-CONVITE-4051e7f422b980a7863dd3d30ab0ae9c"
   },
   {
@@ -8914,6 +9802,8 @@
    "alt_fim": null,
    "gravado": "2026-10-20",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-NOITE-TRAMONTINA-4031e7f422b980fea1f4d7a0f266e54e"
   },
   {
@@ -8932,6 +9822,8 @@
    "alt_fim": null,
    "gravado": "2026-10-14",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-DEPOIMENTO-JARDIM-3fa1e7f422b980869f28f3b8c379cbb3"
   },
   {
@@ -8952,6 +9844,8 @@
    "alt_fim": null,
    "gravado": "2026-10-14",
    "publicacao": "2026-11-05",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-BLACK-FRIDAY-02-3fa1e7f422b980218879c895c79032d0"
   },
   {
@@ -8972,6 +9866,8 @@
    "alt_fim": null,
    "gravado": "2026-10-14",
    "publicacao": "2026-11-01",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-BLACK-FRIDAY-01-3fa1e7f422b980b78a2eeb6adbd2a9b4"
   },
   {
@@ -8992,6 +9888,8 @@
    "alt_fim": null,
    "gravado": "2026-10-14",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-WELLNESS-02-3fa1e7f422b98080952dc4864913b98d"
   },
   {
@@ -9012,6 +9910,8 @@
    "alt_fim": null,
    "gravado": "2026-10-14",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-WELLNESS-01-3fa1e7f422b980a4b0aed6d5eab0b0d6"
   },
   {
@@ -9032,6 +9932,8 @@
    "alt_fim": null,
    "gravado": "2026-10-05",
    "publicacao": "2026-10-13",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-CONFRATERNIZA-O-3f31e7f422b980099ff8c36ffcf7ebda"
   },
   {
@@ -9052,6 +9954,8 @@
    "alt_fim": null,
    "gravado": "2026-10-05",
    "publicacao": "2026-10-13",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-CAF-S-E-DOCES-3f31e7f422b980db862be850a6b28b57"
   },
   {
@@ -9073,6 +9977,8 @@
    "alt_fim": null,
    "gravado": "2026-10-27",
    "publicacao": "2026-11-03",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-DEPOIMENTO-03-4061e7f422b9808b8493ea735d960eed"
   },
   {
@@ -9094,6 +10000,8 @@
    "alt_fim": null,
    "gravado": "2026-10-27",
    "publicacao": "2026-11-03",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-DEPOIMENTO-02-4061e7f422b98077a780cf158c75ab36"
   },
   {
@@ -9115,6 +10023,8 @@
    "alt_fim": null,
    "gravado": "2026-10-22",
    "publicacao": "2026-10-29",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-DEPOIMENTO-01-4061e7f422b98075a375ea2fb591aa16"
   },
   {
@@ -9133,6 +10043,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CORRE-O-FIBRAVIVA-40e1e7f422b981e1b612e3c983097c66"
   },
   {
@@ -9154,6 +10066,8 @@
    "alt_fim": null,
    "gravado": "2026-09-18",
    "publicacao": "2026-11-02",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-MINI-PODCAST-CORTE-2-3ef1e7f422b980ec9258fca1bcef56d5"
   },
   {
@@ -9174,6 +10088,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-LENTES-EM-RESINA-3ec1e7f422b9803289f2ff300a0ec168"
   },
   {
@@ -9195,6 +10111,8 @@
    "alt_fim": null,
    "gravado": "2026-09-18",
    "publicacao": "2026-11-02",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-MINI-PODCAST-CORTE-1-3e91e7f422b980688931ce6a2c55f13c"
   },
   {
@@ -9213,6 +10131,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-DEPOIMENTO-EVOLVE-4081e7f422b9801782c0e596806cc28f"
   },
   {
@@ -9231,6 +10151,8 @@
    "alt_fim": null,
    "gravado": "2026-10-28",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-V-DEO-01-40e1e7f422b98110ab50fc79ab5407e0"
   },
   {
@@ -9249,6 +10171,8 @@
    "alt_fim": null,
    "gravado": "2026-10-31",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-HALLOWEEN-40e1e7f422b981f1ae55c9fd20c242ad"
   },
   {
@@ -9267,6 +10191,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BFE-DEPOIMENTO-EVOLVE-4081e7f422b980749bf2cbdd407799f0"
   },
   {
@@ -9285,6 +10211,8 @@
    "alt_fim": null,
    "gravado": "2026-11-07",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-DIAMOND-4131e7f422b98152a9ffec68808bb692"
   },
   {
@@ -9305,6 +10233,8 @@
    "alt_fim": null,
    "gravado": "2026-11-09",
    "publicacao": "2026-11-12",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHOKOLATEN-MIME-CHOKOLATEN-4151e7f422b9801ca5b2cd6f06bf6fb9"
   },
   {
@@ -9323,6 +10253,8 @@
    "alt_fim": null,
    "gravado": "2026-11-04",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BFE-V-DEO-01-4131e7f422b98137ad39f4bdf73fbc1c"
   },
   {
@@ -9341,6 +10273,8 @@
    "alt_fim": null,
    "gravado": "2026-11-04",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BFE-V-DEO-02-4131e7f422b9817e847ceb3be8aff8f3"
   },
   {
@@ -9361,6 +10295,8 @@
    "alt_fim": null,
    "gravado": "2026-11-10",
    "publicacao": "2026-11-14",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-ADS-02-4171e7f422b98056a792e71cd1cab5d3"
   },
   {
@@ -9381,6 +10317,8 @@
    "alt_fim": null,
    "gravado": "2026-11-10",
    "publicacao": "2026-11-14",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-ADS-01-4171e7f422b9809e80ccfbcd81eadbab"
   },
   {
@@ -9401,6 +10339,8 @@
    "alt_fim": null,
    "gravado": "2026-11-11",
    "publicacao": "2026-11-18",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-AD-02-41c1e7f422b980e0a73ad955a16c7b41"
   },
   {
@@ -9421,6 +10361,8 @@
    "alt_fim": null,
    "gravado": "2026-11-11",
    "publicacao": "2026-11-18",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-AD-05-41c1e7f422b980108229f5697d15cc4e"
   },
   {
@@ -9441,6 +10383,8 @@
    "alt_fim": null,
    "gravado": "2026-11-11",
    "publicacao": "2026-11-18",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-AD-04-41c1e7f422b980cd801ee11b7e1e43f2"
   },
   {
@@ -9461,6 +10405,8 @@
    "alt_fim": null,
    "gravado": "2026-11-11",
    "publicacao": "2026-11-18",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-AD-03-41c1e7f422b9809b92c9fa2bb17e5b09"
   },
   {
@@ -9481,6 +10427,8 @@
    "alt_fim": null,
    "gravado": "2026-11-11",
    "publicacao": "2026-11-18",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-AD-01-41c1e7f422b980f4a5e5c603e334caf4"
   },
   {
@@ -9499,6 +10447,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": "2026-11-18",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-TORO-HEAT-GAMES-4181e7f422b9817dbd6fdf961ceabcb2"
   },
   {
@@ -9517,6 +10467,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-VISITA-NOVEMBRO-40e1e7f422b9812a8451c53e4d3e98b4"
   },
   {
@@ -9537,6 +10489,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-V-DEO-03-4091e7f422b9818a9570c4f5d28a611d"
   },
   {
@@ -9557,6 +10511,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-V-DEO-04-4091e7f422b98117a200d0cf4950975c"
   },
   {
@@ -9575,6 +10531,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-CASA-2-PEDRAS-4071e7f422b98020aad3f68d0a77352a"
   },
   {
@@ -9595,6 +10553,8 @@
    "alt_fim": null,
    "gravado": "2026-11-25",
    "publicacao": "2026-11-26",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-BLACK-CUNHA-04-4241e7f422b9810fbf8dd0e83aad7d62"
   },
   {
@@ -9615,6 +10575,8 @@
    "alt_fim": null,
    "gravado": "2026-11-25",
    "publicacao": "2026-11-26",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-BLACK-CUNHA-03-4241e7f422b98112b6b0ee4b88ce390a"
   },
   {
@@ -9635,6 +10597,8 @@
    "alt_fim": null,
    "gravado": "2026-11-25",
    "publicacao": "2026-11-26",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-BLACK-CUNHA-01-4241e7f422b98153bd18db2ad7853cb9"
   },
   {
@@ -9655,6 +10619,8 @@
    "alt_fim": null,
    "gravado": "2026-11-25",
    "publicacao": "2026-11-26",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-BLACK-CUNHA-06-4241e7f422b981a1bc1fef3036b509b4"
   },
   {
@@ -9675,6 +10641,8 @@
    "alt_fim": null,
    "gravado": "2026-11-25",
    "publicacao": "2026-11-26",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-BLACK-CUNHA-05-4241e7f422b981b2b0fbc45f77e250a7"
   },
   {
@@ -9695,6 +10663,8 @@
    "alt_fim": null,
    "gravado": "2026-11-25",
    "publicacao": "2026-11-26",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-BLACK-CUNHA-07-4241e7f422b981b5aa56c800354370a3"
   },
   {
@@ -9715,6 +10685,8 @@
    "alt_fim": null,
    "gravado": "2026-11-25",
    "publicacao": "2026-11-26",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-BLACK-CUNHA-02-4241e7f422b981bb81a8e43909369622"
   },
   {
@@ -9735,6 +10707,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": "2026-09-28",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-SE-SEU-V-DEO-PARECE-UM-AN-NCIO-3d71e7f422b9800ebda4f80a47fd7139"
   },
   {
@@ -9753,6 +10727,8 @@
    "alt_fim": null,
    "gravado": "2026-11-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-V-DEO-03-4261e7f422b98105accfe2a80dcc9094"
   },
   {
@@ -9771,6 +10747,8 @@
    "alt_fim": null,
    "gravado": "2026-11-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-V-DEO-01-4261e7f422b9812191eaf80f36659478"
   },
   {
@@ -9789,6 +10767,8 @@
    "alt_fim": null,
    "gravado": "2026-11-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-V-DEO-03-4261e7f422b981b5ae7ed1fa29eba1e7"
   },
   {
@@ -9809,6 +10789,8 @@
    "alt_fim": null,
    "gravado": "2026-11-14",
    "publicacao": "2026-11-21",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BABY-DOLLY-INAUGURA-O-ESPA-O-PET-4181e7f422b9814fb6a1e5e52fda62dc"
   },
   {
@@ -9830,6 +10812,8 @@
    "alt_fim": null,
    "gravado": "2026-09-18",
    "publicacao": "2026-11-02",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-MINI-PODCAST-CORTE-5-3ef1e7f422b98039a34fced0ff5c5e74"
   },
   {
@@ -9851,6 +10835,8 @@
    "alt_fim": null,
    "gravado": "2026-09-18",
    "publicacao": "2026-11-02",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-MINI-PODCAST-CORTE-4-3ef1e7f422b980d2b0c2d076e376d4cc"
   },
   {
@@ -9872,6 +10858,8 @@
    "alt_fim": null,
    "gravado": "2026-09-18",
    "publicacao": "2026-11-02",
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-MINI-PODCAST-CORTE-3-3ef1e7f422b980a38652d4bdd49c80d1"
   },
   {
@@ -9890,6 +10878,8 @@
    "alt_fim": null,
    "gravado": "2026-11-26",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-APARTAMENTO-PI-ARRAS-4261e7f422b9817fb195f2eb89a7c10c"
   },
   {
@@ -9908,6 +10898,8 @@
    "alt_fim": null,
    "gravado": "2026-11-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-PASSADO-PRESENTE-FUTURO-43c1e7f422b980fd81e3cfcc9386269d"
   },
   {
@@ -9926,6 +10918,8 @@
    "alt_fim": null,
    "gravado": "2026-11-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-JANTAR-4261e7f422b981dba4d0e164b413e3ff"
   },
   {
@@ -9944,6 +10938,8 @@
    "alt_fim": null,
    "gravado": "2026-11-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-CASA-MORRO-4221e7f422b98051b1d6d8dcb2a0b306"
   },
   {
@@ -9962,6 +10958,8 @@
    "alt_fim": null,
    "gravado": "2026-11-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-BANDEJA-CAINDO-4261e7f422b9814f88a4f42c54d5c210"
   },
   {
@@ -9980,6 +10978,8 @@
    "alt_fim": null,
    "gravado": "2026-11-25",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-V-DEO-02-4261e7f422b981e49493c1a6412004c7"
   },
   {
@@ -9998,6 +10998,8 @@
    "alt_fim": null,
    "gravado": "2026-11-26",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-APTO-PI-ARRAS-4261e7f422b981aa8742e4b5fe449679"
   },
   {
@@ -10016,6 +11018,8 @@
    "alt_fim": null,
    "gravado": "2026-11-27",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-VISITA-NAVEGANTES-4261e7f422b981c5b6abd7b1a6e8a434"
   },
   {
@@ -10034,6 +11038,8 @@
    "alt_fim": null,
    "gravado": "2026-11-26",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-TRAMONTINA-4261e7f422b981c196abd80c04e7b416"
   },
   {
@@ -10052,6 +11058,8 @@
    "alt_fim": "2026-12-17",
    "gravado": "2026-12-01",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/ALESSANDRA-IM-VEL-IA-42b1e7f422b98057995ffb525e7239cb"
   },
   {
@@ -10070,6 +11078,8 @@
    "alt_fim": null,
    "gravado": "2026-12-07",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PROMA-HYPERION-4301e7f422b980668735c9166531bdc0"
   },
   {
@@ -10088,6 +11098,8 @@
    "alt_fim": null,
    "gravado": "2026-12-07",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PROMA-HELIANTHUS-4301e7f422b980e98a95c9ad9217a520"
   },
   {
@@ -10106,6 +11118,8 @@
    "alt_fim": null,
    "gravado": "2026-12-07",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-NATAL-4381e7f422b9814a8bebf1ce398573a7"
   },
   {
@@ -10126,6 +11140,8 @@
    "alt_fim": null,
    "gravado": "2026-12-07",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-AGRADECIMENTO-4381e7f422b981fdaa63f283db2376a7"
   },
   {
@@ -10144,6 +11160,8 @@
    "alt_fim": null,
    "gravado": "2026-12-10",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHOKOLATEN-V-DEO-02-4361e7f422b9812ea3b1c084c4ce7a4c"
   },
   {
@@ -10162,6 +11180,8 @@
    "alt_fim": null,
    "gravado": "2026-12-10",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHOKOLATEN-DEGUSTA-O-4361e7f422b98155ad70d481bffd4ba4"
   },
   {
@@ -10180,6 +11200,8 @@
    "alt_fim": null,
    "gravado": "2026-12-10",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHOKOLATEN-V-DEO-03-4361e7f422b9815da65ccd4a53234b6f"
   },
   {
@@ -10198,6 +11220,8 @@
    "alt_fim": null,
    "gravado": "2026-12-10",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHOKOLATEN-CHOKOQUEBRA-DERRETIDO-4361e7f422b9819db92df3be71d94344"
   },
   {
@@ -10218,6 +11242,8 @@
    "alt_fim": null,
    "gravado": "2026-12-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-KANPAI-4381e7f422b981658f7cc9170d4d045c"
   },
   {
@@ -10238,6 +11264,8 @@
    "alt_fim": null,
    "gravado": "2026-12-15",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-AGRADECIMENTO-FIM-DE-ANO-4381e7f422b9815fbc55dd66a1d43216"
   },
   {
@@ -10254,8 +11282,10 @@
    "ed_fim": null,
    "alt_ini": null,
    "alt_fim": null,
-   "gravado": null,
+   "gravado": "2026-12-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-MURPHY-43d1e7f422b9802ba99ff3ce48cfdd7e"
   },
   {
@@ -10272,14 +11302,16 @@
    "ed_fim": null,
    "alt_ini": null,
    "alt_fim": null,
-   "gravado": null,
+   "gravado": "2026-12-20",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-HALF-HYROX-43d1e7f422b980efa782c5f3fbe0a48c"
   },
   {
    "titulo": "[EVOLVE] CAPTAÇÃO [] DESCARREGAR CARTÃO (CAPTAÇÃO 15/12)",
    "cliente": "EVOLVE",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10292,12 +11324,14 @@
    "alt_fim": null,
    "gravado": "2026-12-21",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-DESCARREGAR-CART-O-CAPTA-O-15-12-43d1e7f422b981898a34e58e3e318b84"
   },
   {
    "titulo": "[HAGUE] CAPTAÇÃO",
    "cliente": "HAGUE",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10310,12 +11344,14 @@
    "alt_fim": null,
    "gravado": "2026-12-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-CAPTA-O-4331e7f422b9817cba91f2f94f1e26d2"
   },
   {
    "titulo": "[EVOLVE] CAPTAÇÃO",
    "cliente": "EVOLVE",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10328,12 +11364,14 @@
    "alt_fim": null,
    "gravado": "2026-12-15",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-4301e7f422b9818b9152e18868602e96"
   },
   {
    "titulo": "[PROMA] CAPTAÇÃO",
    "cliente": "PROMA",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10346,12 +11384,14 @@
    "alt_fim": null,
    "gravado": "2026-12-07",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PROMA-CAPTA-O-42c1e7f422b981c99a64c2d4bc3e5b12"
   },
   {
    "titulo": "CAPTAÇÃO — Captação - Andressa Corretora",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10364,12 +11404,14 @@
    "alt_fim": null,
    "gravado": "2026-12-08",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CAPTA-O-Capta-o-Andressa-Corretora-42b1e7f422b981bc8e1dd178b2c9d0b2"
   },
   {
    "titulo": "CAPTAÇÃO — Captação - Alessandra Corretora",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10382,12 +11424,14 @@
    "alt_fim": null,
    "gravado": "2026-12-01",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CAPTA-O-Capta-o-Alessandra-Corretora-4291e7f422b9816f88e5fa33daa7acb5"
   },
   {
    "titulo": "[JARDIM] CAPTAÇÃO",
    "cliente": "JARDIM",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10400,12 +11444,14 @@
    "alt_fim": null,
    "gravado": "2026-12-07",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-CAPTA-O-4261e7f422b981bc82d6d787032273b2"
   },
   {
    "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 5",
    "cliente": "GLAR",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10418,12 +11464,14 @@
    "alt_fim": null,
    "gravado": "2026-12-01",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-5-4261e7f422b981a8aec9c6e687da1a61"
   },
   {
    "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 4",
    "cliente": "GLAR",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10436,12 +11484,14 @@
    "alt_fim": null,
    "gravado": "2026-12-01",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-4-4261e7f422b9811da440f9e12921e1de"
   },
   {
    "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 3",
    "cliente": "GLAR",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10454,6 +11504,8 @@
    "alt_fim": null,
    "gravado": "2026-12-01",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-3-4261e7f422b98136b885d8541cf91b1f"
   },
   {
@@ -10472,6 +11524,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-APARTAMENTO-SOBRINHOS-4261e7f422b98124a9bef97ae88c0379"
   },
   {
@@ -10490,12 +11544,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-ROOFTOP-DEIA-PARTE-3-4261e7f422b981c28bc3f78b8d59f535"
   },
   {
    "titulo": "[EMPÓRIO DAS PEDRAS] CAPTAÇÃO",
    "cliente": "EMPÓRIO DAS PEDRAS",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10508,12 +11564,14 @@
    "alt_fim": null,
    "gravado": "2026-11-27",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-CAPTA-O-4231e7f422b981c6ae05f040c8c72223"
   },
   {
    "titulo": "[HAGUE] CAPTAÇÃO",
    "cliente": "HAGUE",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10526,12 +11584,14 @@
    "alt_fim": null,
    "gravado": "2026-11-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-CAPTA-O-4191e7f422b981a09e03f60bbe1bb6bc"
   },
   {
    "titulo": "[EVOLVE] CAPTAÇÃO",
    "cliente": "EVOLVE",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10544,6 +11604,8 @@
    "alt_fim": null,
    "gravado": "2026-11-26",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-4161e7f422b981d69281f9588ca87a34"
   },
   {
@@ -10562,6 +11624,8 @@
    "alt_fim": null,
    "gravado": "2026-11-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-CAPTA-O-4151e7f422b9815dab58ed52ff01ec85"
   },
   {
@@ -10580,12 +11644,14 @@
    "alt_fim": null,
    "gravado": "2026-11-14",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CAPTA-O-Capta-o-Inaugura-o-Baby-Dolly-4151e7f422b981baa492fc2411ee8c99"
   },
   {
    "titulo": "[PIKOLIN] CAPTAÇÃO",
    "cliente": "PIKOLIN",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10598,6 +11664,8 @@
    "alt_fim": null,
    "gravado": "2026-11-10",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-CAPTA-O-4131e7f422b98130bcd2def0dc15dedb"
   },
   {
@@ -10616,12 +11684,14 @@
    "alt_fim": null,
    "gravado": "2026-11-11",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-CAPTA-O-4101e7f422b98152869bd1923537785a"
   },
   {
    "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 5",
    "cliente": "GLAR",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10634,12 +11704,14 @@
    "alt_fim": null,
    "gravado": "2026-11-27",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-5-40f1e7f422b98112b642d0b85489c1b7"
   },
   {
    "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 4",
    "cliente": "GLAR",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10652,12 +11724,14 @@
    "alt_fim": null,
    "gravado": "2026-11-27",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-4-40f1e7f422b98112b33feaed0cc043e5"
   },
   {
    "titulo": "[GLAR] CAPTAÇÃO [] MINI PODCAST CORTE 3",
    "cliente": "GLAR",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10670,6 +11744,8 @@
    "alt_fim": null,
    "gravado": "2026-11-27",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-3-40f1e7f422b9816a8101d74183f12462"
   },
   {
@@ -10688,6 +11764,8 @@
    "alt_fim": null,
    "gravado": "2026-11-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-5-40f1e7f422b981bfb069ccf0c2ee9072"
   },
   {
@@ -10706,6 +11784,8 @@
    "alt_fim": null,
    "gravado": "2026-11-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-4-40f1e7f422b9819d9c48cdcefa7a69c2"
   },
   {
@@ -10724,6 +11804,8 @@
    "alt_fim": null,
    "gravado": "2026-11-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-3-40f1e7f422b981c595bec6481b94cc9d"
   },
   {
@@ -10742,6 +11824,8 @@
    "alt_fim": null,
    "gravado": "2026-11-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-2-40f1e7f422b9816ab5d5f069068b9782"
   },
   {
@@ -10760,6 +11844,8 @@
    "alt_fim": null,
    "gravado": "2026-11-05",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-MINI-PODCAST-CORTE-1-40f1e7f422b981b3a23df50238337102"
   },
   {
@@ -10778,6 +11864,8 @@
    "alt_fim": null,
    "gravado": "2026-11-04",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-CAPTA-O-40d1e7f422b9811b8ebdc9db2b917748"
   },
   {
@@ -10796,12 +11884,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-VISITAS-P2-4071e7f422b98067a07fee34dfa903f9"
   },
   {
    "titulo": "[EVOLVE] CAPTAÇÃO",
    "cliente": "EVOLVE",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10814,12 +11904,14 @@
    "alt_fim": null,
    "gravado": "2026-10-30",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-4071e7f422b981b9851dc0fb2463f0c7"
   },
   {
    "titulo": "(sem título)",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10832,6 +11924,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/4051e7f422b980e0a1ecc7ceebc6355a"
   },
   {
@@ -10850,6 +11944,8 @@
    "alt_fim": null,
    "gravado": "2026-10-28",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-CAPTA-O-4031e7f422b981049575d7ac41a5a36f"
   },
   {
@@ -10868,6 +11964,8 @@
    "alt_fim": null,
    "gravado": "2026-10-27",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-DEPOIMENTO-4021e7f422b981cba48af73bc33d70b6"
   },
   {
@@ -10886,6 +11984,8 @@
    "alt_fim": null,
    "gravado": "2026-10-27",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-3ff1e7f422b981d792a3f135d8c9ebe5"
   },
   {
@@ -10904,6 +12004,8 @@
    "alt_fim": null,
    "gravado": "2026-10-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PROMA-CAPTA-O-REAL-VIDROS-3fb1e7f422b9815a830cdef344eb8f87"
   },
   {
@@ -10922,6 +12024,8 @@
    "alt_fim": null,
    "gravado": "2026-10-20",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-CAPTA-O-3fa1e7f422b981ccb072cb5e8bf380ff"
   },
   {
@@ -10940,6 +12044,8 @@
    "alt_fim": null,
    "gravado": "2026-10-14",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MABOOH-CAPTA-O-3f81e7f422b98102a8f8df837ab7dcc3"
   },
   {
@@ -10958,12 +12064,14 @@
    "alt_fim": null,
    "gravado": "2026-10-20",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-EVENTO-CAPTA-O-3f71e7f422b9810e89f5fce6efe11610"
   },
   {
    "titulo": "[CUNHA] CAPTAÇÃO",
    "cliente": "CUNHA",
-   "status": null,
+   "status": "À Delegar",
    "fase": "Captação",
    "responsavel": null,
    "categoria": null,
@@ -10976,6 +12084,8 @@
    "alt_fim": null,
    "gravado": "2026-11-25",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-CAPTA-O-3f61e7f422b981b4a41ac68fc5c010ca"
   },
   {
@@ -10994,6 +12104,8 @@
    "alt_fim": null,
    "gravado": "2026-10-14",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-CAPTA-O-3f41e7f422b981338e56d9044494a600"
   },
   {
@@ -11012,6 +12124,8 @@
    "alt_fim": null,
    "gravado": "2026-10-14",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-3f41e7f422b9817abc13f69caaec04f2"
   },
   {
@@ -11030,6 +12144,8 @@
    "alt_fim": null,
    "gravado": "2026-10-15",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-3f11e7f422b9810983dacfe7e082f7b1"
   },
   {
@@ -11048,12 +12164,14 @@
    "alt_fim": null,
    "gravado": "2026-10-13",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-3f11e7f422b981a3ad15fffd00a6b937"
   },
   {
    "titulo": "[]",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -11066,6 +12184,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3f01e7f422b980208121dee2993cd84d"
   },
   {
@@ -11084,6 +12204,8 @@
    "alt_fim": null,
    "gravado": "2026-10-06",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CAPTA-O-Capta-o-Sicredi-3ed1e7f422b981cca81fc73de0decc7c"
   },
   {
@@ -11102,6 +12224,8 @@
    "alt_fim": null,
    "gravado": "2026-10-02",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-CAPTA-O-3ea1e7f422b981c5b8fcf1b9f12ada4f"
   },
   {
@@ -11120,12 +12244,14 @@
    "alt_fim": null,
    "gravado": "2026-10-01",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-CAPTA-O-3ea1e7f422b98118b749fb18ea851b5e"
   },
   {
    "titulo": "[]",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -11138,12 +12264,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3ea1e7f422b980668099d24527f15474"
   },
   {
    "titulo": "[]",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -11156,12 +12284,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3ea1e7f422b9808985e3f2a1a2d7648e"
   },
   {
    "titulo": "[]",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -11174,12 +12304,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3ea1e7f422b980459d04ed67ddbb7276"
   },
   {
    "titulo": "[]",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -11192,12 +12324,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3ea1e7f422b980bba499f6ce56d7fe32"
   },
   {
    "titulo": "[]",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -11210,12 +12344,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3ea1e7f422b98041a8ccd23b2279b1eb"
   },
   {
    "titulo": "[]",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -11228,6 +12364,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3ea1e7f422b98093ad46fb5f0327ff10"
   },
   {
@@ -11246,6 +12384,8 @@
    "alt_fim": null,
    "gravado": "2026-10-01",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-3ea1e7f422b981e78cdaca7076939e80"
   },
   {
@@ -11264,6 +12404,8 @@
    "alt_fim": null,
    "gravado": "2026-09-26",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-CAPTA-O-3e71e7f422b981a0be56e95227635657"
   },
   {
@@ -11282,6 +12424,8 @@
    "alt_fim": null,
    "gravado": "2026-09-24",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CAPTA-O-3e51e7f422b98126ab53fdc0fc06ae13"
   },
   {
@@ -11300,12 +12444,14 @@
    "alt_fim": null,
    "gravado": "2026-09-29",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-RISOTO-3e41e7f422b981cc8d7fcc8be5855b91"
   },
   {
    "titulo": "[]",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -11318,12 +12464,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3e41e7f422b980a58cb2ed7c6dfe864f"
   },
   {
    "titulo": "[]",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -11336,6 +12484,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3e41e7f422b980bfb1aded55904a8a5c"
   },
   {
@@ -11354,6 +12504,8 @@
    "alt_fim": null,
    "gravado": "2026-11-07",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-DIAMOND-3e41e7f422b9814b8257deca89ee1d59"
   },
   {
@@ -11372,6 +12524,8 @@
    "alt_fim": null,
    "gravado": "2026-09-22",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-CAPTA-O-3e31e7f422b981f2920ad02d2f075990"
   },
   {
@@ -11390,6 +12544,8 @@
    "alt_fim": null,
    "gravado": "2026-10-01",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-CAPTA-O-V-DEOS-E-FOTOS-3e21e7f422b9819ca107ea2476106077"
   },
   {
@@ -11408,12 +12564,14 @@
    "alt_fim": null,
    "gravado": "2026-09-24",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-CAPTA-O-CL-NICA-3e01e7f422b981aa97f9c8a8fd07ed44"
   },
   {
    "titulo": "(sem título)",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -11426,12 +12584,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3e01e7f422b980b081b9c1a6ed93e34a"
   },
   {
    "titulo": "(sem título)",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -11444,6 +12604,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3e01e7f422b98060924bde82bb19f471"
   },
   {
@@ -11462,6 +12624,8 @@
    "alt_fim": null,
    "gravado": "2026-09-24",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/DEZARI-CAPTA-3df1e7f422b981fb86cce2a2e97e0159"
   },
   {
@@ -11480,6 +12644,8 @@
    "alt_fim": null,
    "gravado": "2026-09-17",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CAPTA-O-3dd1e7f422b981a2b39bfa0f9d5aa7c5"
   },
   {
@@ -11498,6 +12664,8 @@
    "alt_fim": null,
    "gravado": "2026-09-17",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-3dd1e7f422b981ccbd7dc7f930c95471"
   },
   {
@@ -11516,6 +12684,8 @@
    "alt_fim": null,
    "gravado": "2026-09-17",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-3dd1e7f422b981709136cee227fc575b"
   },
   {
@@ -11534,6 +12704,8 @@
    "alt_fim": null,
    "gravado": "2026-09-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-3dd1e7f422b981a595c8d6a7904b86ae"
   },
   {
@@ -11552,6 +12724,8 @@
    "alt_fim": null,
    "gravado": "2026-09-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-3dc1e7f422b9813b8077d2b4c2db0378"
   },
   {
@@ -11570,6 +12744,8 @@
    "alt_fim": null,
    "gravado": "2026-09-15",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CAPTA-O-3dc1e7f422b98179b368ca0cfa7a885e"
   },
   {
@@ -11588,6 +12764,8 @@
    "alt_fim": null,
    "gravado": "2026-09-17",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CAPTA-O-Capta-o-Bea-BC-3d81e7f422b981b2bcd0eba0022c0fba"
   },
   {
@@ -11606,6 +12784,8 @@
    "alt_fim": null,
    "gravado": "2026-09-18",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-3d81e7f422b981d9aae4cb5e77b58403"
   },
   {
@@ -11624,6 +12804,8 @@
    "alt_fim": null,
    "gravado": "2026-09-11",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CAPTA-O-3d71e7f422b98105b04dfe5f880b02f9"
   },
   {
@@ -11642,6 +12824,8 @@
    "alt_fim": null,
    "gravado": "2026-09-12",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-CLEAR-DAY-3d71e7f422b9818aa54afbf7a9c9199b"
   },
   {
@@ -11660,6 +12844,8 @@
    "alt_fim": null,
    "gravado": "2026-09-11",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-CLEAR-DAY-3d71e7f422b981cebe2ef642525c61a9"
   },
   {
@@ -11678,6 +12864,8 @@
    "alt_fim": null,
    "gravado": "2026-09-10",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-3d71e7f422b98197809de3551d7fad22"
   },
   {
@@ -11696,6 +12884,8 @@
    "alt_fim": null,
    "gravado": "2026-09-30",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-CAPTA-O-3d51e7f422b9811cbab2fc4229f39024"
   },
   {
@@ -11714,6 +12904,8 @@
    "alt_fim": null,
    "gravado": "2026-09-10",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GLAR-CAPTA-O-3d51e7f422b98145ad89e6cc587426f5"
   },
   {
@@ -11732,6 +12924,8 @@
    "alt_fim": null,
    "gravado": "2026-09-03",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-AMBIENTE-3ce1e7f422b98120bfeedc3c664fd32c"
   },
   {
@@ -11750,6 +12944,8 @@
    "alt_fim": null,
    "gravado": "2026-09-01",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CAPTA-O-3cd1e7f422b981b2a3d9ec9e0f1e076f"
   },
   {
@@ -11768,6 +12964,8 @@
    "alt_fim": null,
    "gravado": "2026-09-01",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-CAPTA-O-3cd1e7f422b981ed8d99d355a35157c7"
   },
   {
@@ -11786,6 +12984,8 @@
    "alt_fim": null,
    "gravado": "2026-09-03",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-CAPTA-O-3c91e7f422b9814fb69cee380dd92f03"
   },
   {
@@ -11804,12 +13004,14 @@
    "alt_fim": null,
    "gravado": "2026-08-28",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EVOLVE-CAPTA-O-3c91e7f422b98156ad85c1952a436cc3"
   },
   {
    "titulo": "(sem título)",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -11822,6 +13024,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3c81e7f422b9800a8179e06cf20d021b"
   },
   {
@@ -11840,6 +13044,8 @@
    "alt_fim": null,
    "gravado": "2026-08-26",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-CAPTA-O-3c81e7f422b981f28d65c9fce981e5ce"
   },
   {
@@ -11858,6 +13064,8 @@
    "alt_fim": null,
    "gravado": "2026-09-09",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-3c71e7f422b981f19104fed2273c7a5e"
   },
   {
@@ -11876,6 +13084,8 @@
    "alt_fim": null,
    "gravado": "2026-08-27",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-CAPTA-O-PI-ARRAS-3c71e7f422b9810ca15cfb1669da50fd"
   },
   {
@@ -11894,6 +13104,8 @@
    "alt_fim": null,
    "gravado": "2026-08-26",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CAPTA-O-3c61e7f422b9811e9ccfd71c85d1331b"
   },
   {
@@ -11914,6 +13126,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/MALWEE-FEBRATEX-3c61e7f422b98060afd1dd5974f72db9"
   },
   {
@@ -11932,6 +13146,8 @@
    "alt_fim": null,
    "gravado": "2026-08-18",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CAPTA-O-3c01e7f422b98188a710f9025ba91fdf"
   },
   {
@@ -11950,6 +13166,8 @@
    "alt_fim": null,
    "gravado": "2026-08-20",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CAPTA-O-Capta-o-Glar-Febratex-3bf1e7f422b98137916cf92a930be349"
   },
   {
@@ -11968,6 +13186,8 @@
    "alt_fim": null,
    "gravado": "2026-08-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HOMENZ-CAPTA-O-3bf1e7f422b981c8a1e0fd6aad8d414c"
   },
   {
@@ -11986,6 +13206,8 @@
    "alt_fim": null,
    "gravado": "2026-08-25",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-CAPTA-O-3bf1e7f422b98178bd57c2077bfcc90d"
   },
   {
@@ -12004,6 +13226,8 @@
    "alt_fim": null,
    "gravado": "2026-08-16",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-CAPTA-O-3bd1e7f422b98184a6bbd6231f5c6fd1"
   },
   {
@@ -12022,6 +13246,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-VOC-V-60-SEGUNDOS-N-S-VEMO-3bb1e7f422b9807ca677f6badaccf0be"
   },
   {
@@ -12040,6 +13266,8 @@
    "alt_fim": null,
    "gravado": "2026-09-02",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BU-CAPTA-O-MAUM-3bb1e7f422b98123b996f4816d718510"
   },
   {
@@ -12058,6 +13286,8 @@
    "alt_fim": null,
    "gravado": "2026-08-21",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-CAPTA-O-3bb1e7f422b981e2b35bcc85638878ac"
   },
   {
@@ -12076,6 +13306,8 @@
    "alt_fim": null,
    "gravado": "2026-08-19",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CAPTA-O-Podcast-Insidhess-Fernanda-e-Monique-3bb1e7f422b981d6a16acaacbb917ae6"
   },
   {
@@ -12094,6 +13326,8 @@
    "alt_fim": null,
    "gravado": "2026-08-14",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-CAPTA-O-3bb1e7f422b981779c9ad6ea78baa6e9"
   },
   {
@@ -12112,6 +13346,8 @@
    "alt_fim": null,
    "gravado": "2026-08-13",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BFE-CAPTA-O-3bb1e7f422b981b2acb0e3b134cde8e1"
   },
   {
@@ -12130,6 +13366,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-O-PODER-DO-COLOR-GRADING-3bb1e7f422b98006bf62f2f67b87ef42"
   },
   {
@@ -12148,6 +13386,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-GRAVA-O-AGOSTO-3ab1e7f422b9803b82a6e3eb2da92382"
   },
   {
@@ -12168,6 +13408,8 @@
    "alt_fim": null,
    "gravado": "2026-07-23",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEA-FRUET-EVOLVE-3aa1e7f422b98030ad68d9ad1085f931"
   },
   {
@@ -12186,6 +13428,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-GRAVA-O-AGOSTO-3a51e7f422b9801883e7f143e3f46543"
   },
   {
@@ -12204,12 +13448,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-GRAVA-O-JUL-3a31e7f422b9807e9a0ec3d405ad8040"
   },
   {
    "titulo": "(sem título)",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": "Petterson",
    "categoria": null,
@@ -12222,12 +13468,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3981e7f422b980619420f3da2ea6e744"
   },
   {
    "titulo": "(sem título)",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": "Maila",
    "categoria": null,
@@ -12240,6 +13488,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3951e7f422b98093a09eed497f5bdb8e"
   },
   {
@@ -12260,6 +13510,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-PR-DIO-COMERCIAL-3921e7f422b980fcba24c094fb1f95f8"
   },
   {
@@ -12278,6 +13530,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/DEZARI-GRAVA-O-JUL-3881e7f422b980c99559c7fd7fe1242e"
   },
   {
@@ -12296,6 +13550,8 @@
    "alt_fim": null,
    "gravado": "2026-06-26",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GATOS-E-ATOS-3801e7f422b98095af3ee5220d6f8997"
   },
   {
@@ -12314,6 +13570,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BEAFRUET-IM-VEL-BC-E-CASACOR-3801e7f422b98051a080deac62e62586"
   },
   {
@@ -12332,6 +13590,8 @@
    "alt_fim": null,
    "gravado": "2026-06-17",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CUNHA-CONTE-DOS-3801e7f422b980a8adbcd36171be236c"
   },
   {
@@ -12350,6 +13610,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/VERTERE-CONTE-DOS-3801e7f422b980b18459f6702b594fce"
   },
   {
@@ -12368,6 +13630,8 @@
    "alt_fim": null,
    "gravado": "2026-06-10",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CONTE-DOS-3801e7f422b98008905dfd01db850d6a"
   },
   {
@@ -12386,6 +13650,8 @@
    "alt_fim": null,
    "gravado": "2026-06-04",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/UPLAY-CAPTA-O-3801e7f422b9806289adf6fbffd206bd"
   },
   {
@@ -12404,6 +13670,8 @@
    "alt_fim": null,
    "gravado": "2026-06-03",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-AN-NCIOS-3801e7f422b980be8028e9ebb0f309fa"
   },
   {
@@ -12422,6 +13690,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LUME-3791e7f422b980a3ac0ad0fb0489da8a"
   },
   {
@@ -12440,6 +13710,8 @@
    "alt_fim": null,
    "gravado": "2026-06-12",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BFE-CAPTA-O-CASAR-O-3791e7f422b980a4b7c9eecae74fba07"
   },
   {
@@ -12458,6 +13730,8 @@
    "alt_fim": null,
    "gravado": "2026-06-09",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-IZAKAYA-CONTE-DOS-3791e7f422b980349f8de0a2c84b1134"
   },
   {
@@ -12476,6 +13750,8 @@
    "alt_fim": null,
    "gravado": "2026-06-11",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-CER-MICA-3791e7f422b9807087dee94721d71f1b"
   },
   {
@@ -12494,6 +13770,8 @@
    "alt_fim": null,
    "gravado": "2026-06-12",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/FLAVOR-BALADA-3791e7f422b980c7aba8d4b4f4cd3433"
   },
   {
@@ -12512,6 +13790,8 @@
    "alt_fim": null,
    "gravado": "2026-06-17",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-3791e7f422b98029b905cfc5d3c68b40"
   },
   {
@@ -12530,6 +13810,8 @@
    "alt_fim": null,
    "gravado": "2026-06-11",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/FLAVOR-CONTE-DO-JUNHO-3791e7f422b980b8a6b7d495b68cc628"
   },
   {
@@ -12548,6 +13830,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BE-RAP-CONTE-DO-JULHO-3791e7f422b980ecbaadf436fa0a41e8"
   },
   {
@@ -12566,6 +13850,8 @@
    "alt_fim": null,
    "gravado": "2026-06-02",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-DIA-DOS-NAMORADOS-3791e7f422b9809c98c5c3fc37b563a1"
   },
   {
@@ -12584,6 +13870,8 @@
    "alt_fim": null,
    "gravado": "2026-06-22",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-GRAVA-O-JUNHO-3791e7f422b980dba7c0dd0e5cf420e0"
   },
   {
@@ -12602,6 +13890,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/Aprovar-35d1e7f422b981039072d8312cfc477e"
   },
   {
@@ -12620,6 +13910,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/Aprovar-35d1e7f422b981c5a50cd7d71620ce9f"
   },
   {
@@ -12638,6 +13930,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/Aprovar-35d1e7f422b98113a2fcfdbb3ae4a20e"
   },
   {
@@ -12656,6 +13950,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/Aprovar-35d1e7f422b981b38376d0acaab9efec"
   },
   {
@@ -12674,6 +13970,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-TEL-ES-3591e7f422b9803db680e36b38892601"
   },
   {
@@ -12694,6 +13992,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-CINEMA-3561e7f422b980a5a33ec8c4ae7c999f"
   },
   {
@@ -12714,6 +14014,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-CAPTA-O-POLTRONA-3561e7f422b980b8b4dedc80154fb72b"
   },
   {
@@ -12734,6 +14036,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-CAPTA-O-CASA-PI-ARRAS-3561e7f422b9808fb594d8c02b8a8986"
   },
   {
@@ -12754,6 +14058,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-CAPTA-O-TREINO-HYROX-3561e7f422b9800d933dfc59440a330b"
   },
   {
@@ -12772,6 +14078,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/Aprovar-3521e7f422b9816185d3de872d7aeda7"
   },
   {
@@ -12790,6 +14098,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/Aprovar-3521e7f422b9816788a2fb5581253d65"
   },
   {
@@ -12808,12 +14118,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/Aprovar-3521e7f422b981559140d480749936a2"
   },
   {
    "titulo": "(sem título)",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": "Petterson",
    "categoria": null,
@@ -12826,6 +14138,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/3441e7f422b9807aa3fff8472ac5623b"
   },
   {
@@ -12846,6 +14160,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/RICHARD-CAPTA-O-3441e7f422b9801e9a9dfa424fe0d2cb"
   },
   {
@@ -12866,6 +14182,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/FLAVOR-DJ-NIGHT-3441e7f422b9802c92f4d6353caf363b"
   },
   {
@@ -12886,6 +14204,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-CAPTA-O-ADS-3441e7f422b980caa984f5d674ebcdb4"
   },
   {
@@ -12906,6 +14226,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-CAPTA-O-CASA-EMMENDORFER-3441e7f422b980daaf21ef737e79c068"
   },
   {
@@ -12927,6 +14249,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-CAPTA-O-3441e7f422b980c996b3ef80d03cf15d"
   },
   {
@@ -12947,6 +14271,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-3441e7f422b980139a7eeb2b0fd7f345"
   },
   {
@@ -12967,6 +14293,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-CAPTA-O-ADS-3441e7f422b9801cb2b7e8e42dc6e890"
   },
   {
@@ -12987,6 +14315,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-A-MARIE-LOADING-3421e7f422b98011a002d684bff801ae"
   },
   {
@@ -13008,6 +14338,8 @@
    "alt_fim": null,
    "gravado": "2026-05-14",
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/LAPIDATO-CAPTA-O-DEPOIMENTO-GANCHOS-33c1e7f422b980b88f41c9287403edc1"
   },
   {
@@ -13029,6 +14361,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-CAPTA-O-BERAP-CARD-PIO-33c1e7f422b98034a3e1d374ae585abb"
   },
   {
@@ -13047,6 +14381,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/Taw-Subir-brutas-reveladas-33b1e7f422b9803e96f8fb424851d19c"
   },
   {
@@ -13067,6 +14403,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-Marie-Video-Elevador-33b1e7f422b980a293e5e215bd70bc03"
   },
   {
@@ -13087,6 +14425,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-HAMBURGER-PEIXE-3361e7f422b9804bacd0ff6f2fbc72d2"
   },
   {
@@ -13107,6 +14447,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/APAE-INSTITUCIONAL-3361e7f422b9809cb099df756bdcd288"
   },
   {
@@ -13127,6 +14469,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/TAW-CAPTA-O-PROFESSOR-CASE-3361e7f422b980bba5adfd4c554e8a25"
   },
   {
@@ -13147,6 +14491,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-CAPTA-O-CHOCOLATES-E-CHAMPAGNE-3361e7f422b98049b7e2e8308225219f"
   },
   {
@@ -13167,6 +14513,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-CAPTA-O-CONTE-DOS-ABRIL-3361e7f422b9806981caf3b031c3874a"
   },
   {
@@ -13187,6 +14535,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-CAPTA-O-BOLSAS-COACH-3361e7f422b9800daf45c1fc69a106a4"
   },
   {
@@ -13207,6 +14557,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/BERAP-CAPTA-O-HAMBURGUER-PEIXE-FOTOS-VIDEO-3361e7f422b980be92abe7f118e42349"
   },
   {
@@ -13227,6 +14579,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-O-DIABO-VESTE-PRADRA-3361e7f422b9807596f6c0774c536da7"
   },
   {
@@ -13247,6 +14601,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-CAPTA-O-HYROX-32e1e7f422b980e2ac7bd493b4fd6d25"
   },
   {
@@ -13267,6 +14623,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PODCAST-ANNE-32d1e7f422b9803eb905c8d04afb1c6d"
   },
   {
@@ -13285,6 +14643,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/Richard-Grava-o-Junho-32d1e7f422b98087a9d2d403c5b1d319"
   },
   {
@@ -13305,6 +14665,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DA-PEDRAS-CAPTA-O-PEDRA-SANTORINI-BLUMENAU-32c1e7f422b98035b815f5e3115a3fa6"
   },
   {
@@ -13325,6 +14687,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-CAPTA-O-ADS-3281e7f422b980c6b4b5daa942cd2599"
   },
   {
@@ -13345,6 +14709,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-HIGHLIGHT-SAMEDAY-31f1e7f422b9806884bdfbc4b032b379"
   },
   {
@@ -13363,6 +14729,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-TV-ALTERA-O-31a1e7f422b98041bfdef4b35744bdf6"
   },
   {
@@ -13383,6 +14751,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-PODCAST-3151e7f422b9805b9be2cc9167b16764"
   },
   {
@@ -13403,6 +14773,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-POLTRONAS-3151e7f422b9802eba71f75d69f206b0"
   },
   {
@@ -13423,6 +14795,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-SOF-MONTEBELO-3151e7f422b980449306cf2ca42508e2"
   },
   {
@@ -13443,6 +14817,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-VIDEO-01-3151e7f422b9809198eef8d33805ffef"
   },
   {
@@ -13463,6 +14839,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-CASAR-O-EP-03-3151e7f422b980358592d5972cbb1940"
   },
   {
@@ -13483,6 +14861,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-CASAR-O-EP-02-3151e7f422b980cd87fcc3419f35d13f"
   },
   {
@@ -13503,6 +14883,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-SIBELE-3101e7f422b980dc8ef1f09925f17755"
   },
   {
@@ -13521,6 +14903,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/VERTERE-CRIATIVOS-30d1e7f422b981a9a289da7cdd546e53"
   },
   {
@@ -13539,6 +14923,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/VERTERE-01-V-DEO-30d1e7f422b98133a848e102e4a6551d"
   },
   {
@@ -13559,6 +14945,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-SPEZIA-CASA-ADS-1-30d1e7f422b981ca98a5d1bf083d7162"
   },
   {
@@ -13577,12 +14965,14 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-REA-DE-FESTAS-30d1e7f422b98169bae1f05cbc93a578"
   },
   {
    "titulo": "(sem título)",
    "cliente": null,
-   "status": null,
+   "status": "À Delegar",
    "fase": null,
    "responsavel": null,
    "categoria": null,
@@ -13595,6 +14985,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/30d1e7f422b9818b9184f4843a7dea9f"
   },
   {
@@ -13613,6 +15005,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/VERTERE-01-V-DEO-30d1e7f422b981b09a71ed0b5e08c8de"
   },
   {
@@ -13631,6 +15025,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/EMP-RIO-DAS-PEDRAS-CONTAINER-CRIATIVO-30d1e7f422b981648c2dc125281775df"
   },
   {
@@ -13649,6 +15045,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-SOF-30d1e7f422b9819abbdbfcbead113c17"
   },
   {
@@ -13667,6 +15065,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/ANDR-FINGUER-PODCAST-10-CORTES-30d1e7f422b981d3af6ed7d4d067e113"
   },
   {
@@ -13685,6 +15085,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-TV-30d1e7f422b98116aafec528a1e1328a"
   },
   {
@@ -13703,6 +15105,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/VIBAR-FESTA-30d1e7f422b9818ca8b6fc39869eabe8"
   },
   {
@@ -13721,6 +15125,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-CRIATIVOS-30d1e7f422b9819193e2c97c377ff0ad"
   },
   {
@@ -13739,6 +15145,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AN-NCIO-30d1e7f422b9819e93b0f425264752d4"
   },
   {
@@ -13757,6 +15165,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-VIDEO-HELLOWEEN-30d1e7f422b9818c8a08c8cd74b7226d"
   },
   {
@@ -13775,6 +15185,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/FORMADORES-DE-MERCADO-TEASER-30d1e7f422b981f3bec1d42c86f5f9af"
   },
   {
@@ -13793,6 +15205,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/SIBELE-EQUIPE-ESCRIT-RIO-30d1e7f422b9812381d8dce285d6f60f"
   },
   {
@@ -13811,6 +15225,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-VIDEOS-REELS-30d1e7f422b98134b2bac3986c794e6c"
   },
   {
@@ -13829,6 +15245,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-FOTOS-1-30d1e7f422b981559bc6c99e1d07a67e"
   },
   {
@@ -13847,6 +15265,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/ANDR-FINGUER-PODCAST-30d1e7f422b98175b198d320072a6756"
   },
   {
@@ -13865,6 +15285,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/AUTOHAUS-HAVAL-H6-30d1e7f422b98183a676ddf598a1ee52"
   },
   {
@@ -13883,6 +15305,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/FORMADORES-DE-MERCADO-VIDEO-EVENTO-30d1e7f422b9810c9b05cbddeeec697b"
   },
   {
@@ -13901,6 +15325,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/HAGUE-VIDEOS-PRATOS-30d1e7f422b98128ad53dabac8a91149"
   },
   {
@@ -13919,6 +15345,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-MESA-DE-NATAL-30d1e7f422b9813c9777f7ae2d991fca"
   },
   {
@@ -13937,6 +15365,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/PIKOLIN-CRIATIVOS-30d1e7f422b9810dafa5cbd3bcebb089"
   },
   {
@@ -13955,6 +15385,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-HOME-CRIATIVOS-30d1e7f422b9817896c2d9e40b408f6d"
   },
   {
@@ -13973,6 +15405,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CHESS-AN-NCIO-30d1e7f422b9819dbdf7ee74ff1ba8b7"
   },
   {
@@ -13993,6 +15427,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/JARDIM-REEDIT-30d1e7f422b98127b4f3cf76d7a41069"
   },
   {
@@ -14011,6 +15447,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/GRANADA-EVENTO-CROSS-30d1e7f422b9816bbd79d23ab97a5ca9"
   },
   {
@@ -14031,6 +15469,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/VERTERE-RETICUL-CITOS-30d1e7f422b98190a4e0dea3a4cdd4a0"
   },
   {
@@ -14051,6 +15491,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/CLINICORP-KICK-OFF-HIGHLIGHT-30d1e7f422b981e08242df1b36c88a82"
   },
   {
@@ -14069,6 +15511,8 @@
    "alt_fim": null,
    "gravado": null,
    "publicacao": null,
+   "enviado": null,
+   "aprovado": null,
    "url": "https://app.notion.com/p/A-MARIE-PROMO-30d1e7f422b981feb91cd23afe1dcbe2"
   }
  ]
