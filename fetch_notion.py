@@ -27,6 +27,7 @@ from datetime import date, datetime, timedelta, timezone
 TZ = timezone(timedelta(hours=-3))          # America/Sao_Paulo
 API = "https://api.notion.com/v1"
 NOTION_VERSION = "2022-06-28"
+META_MES = 25
 
 # Fallback caso a integração não tenha permissão de ler nomes de usuário.
 # Os três últimos são guests que saíram do workspace (o Notion não devolve
@@ -167,17 +168,18 @@ def main():
             # o fallback cobre o caso de alguém desfazer a renomeação)
             "gravado": p_date(pr.get("Gravado")) or p_date(pr.get("Data")),
             "publicacao": p_date(pr.get("Publicação")),
+            "enviado": p_date(pr.get("Enviado ao cliente em")),
+            "aprovado": p_date(pr.get("Aprovado em")),
             "url": linha.get("url"),
         })
 
     cfg = {
         "gerado_em": agora.strftime("%Y-%m-%dT%H:%M:%S-03:00"),
         "mes_ref": "%04d-%02d" % (agora.year, agora.month),
-        "meta_mes": int(env("META_MES", False, "50")),
-        "meta_dist": {
-            "Maila": int(env("META_MAILA", False, "70")),
-            "Petterson": int(env("META_PETTERSON", False, "30")),
-        },
+        # Meta de 25 vídeos/mês (Peterson, 23/12/2026). Fica aqui, e não no
+        # workflow: META_MES, META_MAILA e META_PETTERSON do painel.yml são
+        # da época de dois editores e não são mais lidas.
+        "meta_mes": META_MES,
         "meta_antecedencia_dias": int(env("META_ANTECEDENCIA", False, "30")),
         "cards": cards,
     }

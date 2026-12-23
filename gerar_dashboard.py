@@ -23,7 +23,11 @@ TZ = timezone(timedelta(hours=-3))
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
 
 FINALIZADO = {"Aprovado/Finalizado", "Drive"}
-EM_APROVACAO = {"Pré Aprovação"}
+# Editado = pronto do nosso lado, falta enviar. Enviado = com o cliente.
+# Nenhum dos dois é aprovado.
+A_ENVIAR = {"Editado", "Pré Aprovação"}
+COM_CLIENTE = {"Enviado ao cliente"}
+EM_APROVACAO = A_ENVIAR | COM_CLIENTE
 EM_EXECUCAO = {"Executando", "Alteração", "Alterado"}
 EM_ALTERACAO = {"Alteração", "Alterado"}
 # Reprovado = o vídeo foi feito e não será usado; o refazer nasce de uma nova
@@ -122,6 +126,16 @@ def dias_uteis(ini, fim):
         if cur.weekday() < 5:
             n += 1
         cur += timedelta(days=1)
+    return n
+
+
+def uteis_entre(ini, fim):
+    """Dias úteis decorridos de ini até fim (mesmo dia = 0), sem feriados."""
+    n, cur = 0, ini
+    while cur < fim:
+        cur += timedelta(days=1)
+        if cur.weekday() < 5 and cur not in FERIADOS:
+            n += 1
     return n
 
 
@@ -241,7 +255,7 @@ def montar(cfg, agora, hoje, todos):
     fila = [c for c in cards if not c["_fim"] and not c["_final"] and not c["_reprov"]]
 
     # ---- ritmo
-    meta = cfg.get("meta_mes", 50)
+    meta = cfg.get("meta_mes", 25)
     ritmo_alvo = meta / du_total
     esperado = round(ritmo_alvo * du_corridos)
     entregue = len(concluidos)
@@ -271,12 +285,26 @@ def montar(cfg, agora, hoje, todos):
     cx_quebrada = [c for c in cards if c.get("complexidade")
                    and c.get("complexidade") not in PESO_COMPLEX]
 
-    # ---- distribuição
-    dist = {}
-    for nome in cfg["meta_dist"]:
-        dist[nome] = len([c for c in concluidos if c.get("responsavel") == nome])
-    sem_resp = len([c for c in concluidos if not c.get("responsavel")])
-    total_atr = sum(dist.values())
+    # ---- editado x enviado x aprovado (no mês)
+    etapas = {
+        "enviar": [c for c in concluidos if c.get("status") in A_ENVIAR],
+        "cliente": [c for c in concluidos if c.get("status") in COM_CLIENTE],
+        "aprov": [c for c in concluidos if c["_final"]],
+    }
+    etapas["outros"] = [c for c in concluidos
+                        if not any(c in etapas[k] for k in ("enviar", "cliente", "aprov"))]
+
+    # ---- da gravação ao vídeo editado, em dias úteis, pelo mês em que ficou
+    # pronto. Stories, reprovados e cards sem Gravado ficam de fora.
+    def _du_edicao(c):
+        if not c["_fim"] or not c["_grav"] or c["_reprov"] or "Stories" in c["_cats"]:
+            return None
+        f = c["_fim"].date()
+        return uteis_entre(c["_grav"], f) if f >= c["_grav"] else None
+    du_mes = [v for v in (_du_edicao(c) for c in todos
+                          if c["_fim"] and prim <= c["_fim"].date() <= ult) if v is not None]
+    du_ano = [v for v in (_du_edicao(c) for c in todos
+                          if c["_fim"] and c["_fim"].year == ano) if v is not None]
 
     # ---- alertas (atraso real = contra a Publicação quando ela existe)
     vence_hoje = [c for c in fila if c["_ref"] == hoje]
@@ -319,8 +347,7 @@ def montar(cfg, agora, hoje, todos):
                 entregue=entregue, ritmo_real=ritmo_real, ritmo_alvo=ritmo_alvo,
                 projecao=projecao, execu=execu, concluidos=concluidos, fila=fila,
                 pct_prazo=pct_prazo, com_prazo=com_prazo, no_prazo=no_prazo,
-                antec=antec, horizonte=horizonte, dist=dist, sem_resp=sem_resp,
-                total_atr=total_atr, meta_dist=cfg["meta_dist"],
+                antec=antec, horizonte=horizonte, etapas=etapas, du_mes=du_mes, du_ano=du_ano,
                 meta_antec=cfg.get("meta_antecedencia_dias", 30),
                 vence_hoje=vence_hoje, atrasados=atrasados, sem_dono=sem_dono,
                 reprovados=reprovados, folga_curta=folga_curta,
@@ -492,16 +519,6 @@ def comentario(m):
                       "A pontualidade preocupa: %d%% das entregas do mês saíram no prazo."
                       % m["pct_prazo"]))
 
-    gaps = []
-    base = m["total_atr"]
-    if base:
-        for nome, alvo in m["meta_dist"].items():
-            pc = round(100 * m["dist"].get(nome, 0) / base)
-            if abs(pc - alvo) > 18:
-                gaps.append("%s em %d%% contra meta de %d%%" % (nome, pc, alvo))
-    if gaps:
-        notas.append((1, "A distribuição 70/30 está torta: %s." % "; ".join(gaps)))
-
     if m["antec"] < m["meta_antec"]:
         notas.append((0, "Seguimos operando colados no prazo: nada pronto com mais de %d dia(s) "
                       "de folga, contra a meta de %d." % (m["antec"], m["meta_antec"])))
@@ -575,7 +592,6 @@ def dados_js(cfg, hoje, todos):
             "u": c.get("url"),
         })
     return {"hoje": hoje.isoformat(), "cards": cards,
-            "metaDist": cfg["meta_dist"],
             "cores": {"Maila": "--s1", "Petterson": "--s2", "Pedro": "--s3",
                       "Ex-editor": "--axis"}}
 
@@ -964,14 +980,7 @@ function render(a,b,label){
   var cor="var("+(D.cores[n]||"--s3")+")";
   segs+='<i style="flex:'+Math.max(v,1)+';background:'+cor+'">'+(pc>=8?'<span>'+pc+'%</span>':'')+'</i>';
   legs+='<span><b style="background:'+cor+'"></b>'+esc(n)+'</span>';
-  var alvo=D.metaDist[n];
-  var metaTxt=alvo!=null?' <span style="color:var(--muted);font-weight:400">/ meta '+alvo+'%</span>':'';
-  var pill="";
-  if(alvo!=null){
-   var gap=pc-alvo,cls=Math.abs(gap)<=8?"p-good":(Math.abs(gap)<=18?"p-warn":"p-crit");
-   pill=' <span class="pill '+cls+'">'+(gap>=0?"+":"")+gap+' p.p.</span>';
-  }
-  lins+='<div class="dline"><span>'+esc(n)+pill+'</span><b>'+v+' de '+base+' &nbsp;·&nbsp; '+pc+'%'+metaTxt+'</b></div>';
+  lins+='<div class="dline"><span>'+esc(n)+'</span><b>'+v+' de '+base+' &nbsp;·&nbsp; '+pc+'%</b></div>';
  });
  if(!base){segs='<i style="flex:1;background:var(--axis)"><span>sem base</span></i>'}
  if(semR){lins+='<div class="dline" style="color:var(--crit)"><span><b style="color:var(--crit)">'+semR+
@@ -1418,29 +1427,34 @@ def render(m, dados, todos):
         xs.append('<span class="%s">%02d</span>' % ("hoje" if eh_hoje else "", s["d"].day))
     pace_top = 100 - (100 * alvo_dia / mx)
 
-    # --- 70/30
-    base = m["total_atr"]
+    # --- editado x enviado x aprovado
+    et = m["etapas"]
+    tot = len(m["concluidos"])
     segs, legs, linhas = [], [], []
-    for nome, alvo in m["meta_dist"].items():
-        n = m["dist"].get(nome, 0)
-        pc = 100 * n / base if base else 0
+    for chave, nome, cor in (("enviar", "Editado, falta enviar", "var(--s2)"),
+                             ("cliente", "Enviado, com o cliente", "var(--s1)"),
+                             ("aprov", "Aprovado", "var(--s3)"),
+                             ("outros", "Em alteração ou outro status", "var(--axis)")):
+        n = len(et[chave])
+        if chave == "outros" and not n:
+            continue
+        pc = round(100 * n / tot) if tot else 0
         if n:
-            segs.append('<i style="flex:%d;background:%s"><span>%d%%</span></i>'
-                        % (max(n, 1), CORES_RESP.get(nome, "var(--s3)"), round(pc)))
-        legs.append('<span><b style="background:%s"></b>%s</span>'
-                    % (CORES_RESP.get(nome, "var(--s3)"), esc(nome)))
-        gap = round(pc) - alvo
-        sinal = "p-good" if abs(gap) <= 8 else ("p-warn" if abs(gap) <= 18 else "p-crit")
-        linhas.append('<div class="dline"><span>%s <span class="pill %s">%+d p.p.</span></span>'
-                      '<b>%d de %d &nbsp;·&nbsp; %d%% <span style="color:var(--muted);font-weight:400">'
-                      '/ meta %d%%</span></b></div>' % (esc(nome), sinal, gap, n, base, round(pc), alvo))
-    if not base:
+            segs.append('<i style="flex:%d;background:%s">%s</i>'
+                        % (n, cor, "<span>%d%%</span>" % pc if pc >= 8 else ""))
+        legs.append('<span><b style="background:%s"></b>%s</span>' % (cor, nome))
+        linhas.append('<div class="dline"><span>%s</span><b>%d de %d &nbsp;·&nbsp; %d%%</b></div>'
+                      % (nome, n, tot, pc))
+    if not tot:
         segs.append('<i style="flex:1;background:var(--axis)"><span>sem base</span></i>')
-    if m["sem_resp"]:
-        linhas.append('<div class="dline" style="color:var(--crit)"><span>'
-                      '<b style="color:var(--crit)">%d card(s) sem responsável</b> ficam fora deste cálculo'
-                      '</span><b style="color:var(--crit)">%d de %d entregas</b></div>'
-                      % (m["sem_resp"], m["sem_resp"], base + m["sem_resp"]))
+
+    def _dias(v):
+        return ("%g" % statistics.median(v)).replace(".", ",") + " d.u." if v else "—"
+    du_note = ("%d de %d em até 5 dias úteis neste mês · ano: mediana %s (%d vídeos).<br>"
+               "Só entra card com Gravado preenchido; sem stories."
+               % (len([v for v in m["du_mes"] if v <= 5]), len(m["du_mes"]),
+                  _dias(m["du_ano"]), len(m["du_ano"]))
+               if m["du_mes"] else "nenhuma entrega do mês tem Gravado preenchido")
 
     # --- alertas
     al = []
@@ -1471,7 +1485,7 @@ def render(m, dados, todos):
                    "<em>%s</em>" % (len(m["reprovados"]),
                                     esc(" · ".join(c["titulo"] for c in m["reprovados"][:5])))))
     if m["sem_dono"]:
-        al.append(('i-warn', '~', "<b>%d card(s) sem responsável</b> — não entram no cálculo do 70/30."
+        al.append(('i-warn', '~', "<b>%d card(s) sem responsável</b> — falta preencher o Responsável no Notion."
                    "<em>%s</em>" % (len(m["sem_dono"]),
                                     esc(" · ".join(c["titulo"] for c in m["sem_dono"][:5])))))
     if m["sem_t_ed"]:
@@ -1606,6 +1620,11 @@ def render(m, dados, todos):
       Leitura por período fica na aba <b>Análise por Período</b>.</div>
   </div>
   <div class="card tile">
+    <div class="lab">Da gravação ao vídeo editado · mediana</div>
+    <div class="val">%(du_txt)s</div>
+    <div class="note">%(du_note)s</div>
+  </div>
+  <div class="card tile">
     <div class="lab">Tempo médio por edição</div>
     <div class="val">%(dur_ed_txt)s</div>
     <div class="note">%(dur_ed_note)s
@@ -1649,7 +1668,7 @@ def render(m, dados, todos):
     </div>
   </div>
   <div class="card">
-    <h2>Distribuição de edições · meta 70/30</h2>
+    <h2>Editado × enviado × aprovado</h2>
     <div class="stack">%(segs)s</div>
     <div class="legend" style="margin-bottom:10px">%(legs)s</div>
     %(linhas)s
@@ -1665,7 +1684,7 @@ def render(m, dados, todos):
   <h2>Comentário</h2>
   <p class="comment">%(comentario)s
   <span class="sig">— Claude · leitura automática gerada a cada atualização do painel, a partir de
-  regras fixas sobre ritmo, prazo, distribuição e preenchimento.</span></p>
+  regras fixas sobre ritmo, prazo e preenchimento.</span></p>
 </div>
 
 <div class="grid g3">
@@ -2001,6 +2020,7 @@ Gerado automaticamente em %(dtitulo)s às %(hora)s.</p>
         n_fila=len(m["fila"]), n_fazer=len([c for c in m["fila"] if not c["_exec"]]),
         n_aberto=len(m["fila"]), n_reprov=len(m["reprovados"]),
         n_exec_ab=len([c for c in m["fila"] if c["_exec"]]),
+        du_txt=_dias(m["du_mes"]), du_note=du_note,
         dur_ed_txt=fmt_dur(sum(m["dur_ed"]) / len(m["dur_ed"]) if m["dur_ed"] else None),
         dur_ed_note=("mediana %s · %d entrega(s) com Edição Início e Fim · tempo de "
                      "calendário, não horas trabalhadas"
